@@ -1,0 +1,2076 @@
+{
+  "max_new_tokens": 16,
+  "prompt_included": false,
+  "scoring": "classification",
+  "unit": "percent",
+  "cells": [
+    {
+      "model": "llama1b",
+      "method": "Base",
+      "task": "cola",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 1043,
+          "score": 80.72866730584852,
+          "result_sha256": "434be8404f8856fc23332a6161b12e3e6ed157fe42b243a0f212e2094679e942"
+        },
+        {
+          "seed": 42,
+          "questions": 1043,
+          "score": 77.56471716203261,
+          "result_sha256": "f1376145497c36e488ee4e9a85bf38adf855425a99fd0509a7ea30fb47b390f0"
+        },
+        {
+          "seed": 123,
+          "questions": 1043,
+          "score": 78.33173537871524,
+          "result_sha256": "a406d3193823ced3723a68004cffda9a88658294d271522351de1880c6a01abc"
+        }
+      ]
+    },
+    {
+      "model": "llama1b",
+      "method": "Base",
+      "task": "mrpc",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 408,
+          "score": 77.20588235294117,
+          "result_sha256": "7ef4ef3392db9e1a2572682b86dceb8e9e3c05acdf79c6ce61108d66b093191d"
+        },
+        {
+          "seed": 456,
+          "questions": 408,
+          "score": 74.01960784313727,
+          "result_sha256": "0b470a2bc43bcfac699c97698e6758d93aa91d768987712aa90cf64d4147b737"
+        },
+        {
+          "seed": 42,
+          "questions": 408,
+          "score": 80.3921568627451,
+          "result_sha256": "ecf32857c8ba3c28f778160d87e9ead0bb34768634b7f3bcfbbac4821d86065e"
+        }
+      ]
+    },
+    {
+      "model": "llama1b",
+      "method": "Base",
+      "task": "rte",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 277,
+          "score": 64.25992779783394,
+          "result_sha256": "0816fca39e123c2a3691839218b00fbd7dfd92cd2a6e0697829cbfe102bc0f9d"
+        },
+        {
+          "seed": 42,
+          "questions": 277,
+          "score": 71.84115523465704,
+          "result_sha256": "53c23443c09dd66605abb7c98382879ef3f5ceac4ca41e11eaf19cc586a75623"
+        },
+        {
+          "seed": 456,
+          "questions": 277,
+          "score": 63.1768953068592,
+          "result_sha256": "2c49dd9a38e0bea5d65e1712f9f783f0277d0a3dd00c027c375d39de373d0e61"
+        }
+      ]
+    },
+    {
+      "model": "llama1b",
+      "method": "Base",
+      "task": "wnli",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 71,
+          "score": 53.52112676056338,
+          "result_sha256": "5341b4735e47a433b59613bda5d9c9f76d03bde9dc95c87af5d3a221d46131e4"
+        },
+        {
+          "seed": 123,
+          "questions": 71,
+          "score": 61.97183098591549,
+          "result_sha256": "34ceb112a63c62becadd5e7dfdd23bc3cc2a5a52261b1750e91e04b73a237bd9"
+        },
+        {
+          "seed": 42,
+          "questions": 71,
+          "score": 50.70422535211267,
+          "result_sha256": "4effc7b13502f78de5a670bee2b1f99bace1f3a5fc99b5248cad56086ec7b210"
+        }
+      ]
+    },
+    {
+      "model": "llama1b",
+      "method": "MTP",
+      "task": "cola",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 1043,
+          "score": 80.34515819750719,
+          "result_sha256": "cffbfa5612d6253a7f6352c33ab6224823020d0e8aa534b7297b31fa47f35073"
+        },
+        {
+          "seed": 42,
+          "questions": 1043,
+          "score": 77.56471716203261,
+          "result_sha256": "ee39e1569192e81f228e41a314168445ee6540f36ab35fbe8e1a9db1fb7c8bc4"
+        },
+        {
+          "seed": 123,
+          "questions": 1043,
+          "score": 80.63279002876318,
+          "result_sha256": "437391621892f8596fb703020649bf00644a685a52af3db9b0ec4553510e0f74"
+        }
+      ]
+    },
+    {
+      "model": "llama1b",
+      "method": "MTP",
+      "task": "mrpc",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 408,
+          "score": 78.67647058823529,
+          "result_sha256": "a76bd8412df453cd28dd1d8c08bde647b281d6c9e71bbb012982643ebbb390bb"
+        },
+        {
+          "seed": 456,
+          "questions": 408,
+          "score": 78.92156862745098,
+          "result_sha256": "31ab3f365cf2f58eac4458906ddabfa848c8d5801b68490e1f4181e8eab434a9"
+        },
+        {
+          "seed": 42,
+          "questions": 408,
+          "score": 82.35294117647058,
+          "result_sha256": "9e144857fec2eac8b05d3865f19ca8bf334b58b9d055319e4c6c9b5372f5d472"
+        }
+      ]
+    },
+    {
+      "model": "llama1b",
+      "method": "MTP",
+      "task": "rte",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 277,
+          "score": 66.06498194945848,
+          "result_sha256": "c5c573b05a1bb751f54b3fc2653a56a66902532203662305b2b1b745e55af1ab"
+        },
+        {
+          "seed": 42,
+          "questions": 277,
+          "score": 73.6462093862816,
+          "result_sha256": "f814822c5235057b8dd35b9299a6b869141ba355d80f2ad32c7e504dbd354120"
+        },
+        {
+          "seed": 456,
+          "questions": 277,
+          "score": 66.06498194945848,
+          "result_sha256": "64825429bc2675050502a8fcba31abf9d349c2c9c09855dec4c3921702b1f1d0"
+        }
+      ]
+    },
+    {
+      "model": "llama1b",
+      "method": "MTP",
+      "task": "wnli",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 71,
+          "score": 50.70422535211267,
+          "result_sha256": "397364f36ac7defef649b30c8a2c281a85d8337ecdb992bd53645400dfcc2c31"
+        },
+        {
+          "seed": 123,
+          "questions": 71,
+          "score": 63.38028169014085,
+          "result_sha256": "c97ab17bc3d8ad3f7d0c4db7cb339717d31bc7dc95fa9a90da43c736aad0ccae"
+        },
+        {
+          "seed": 42,
+          "questions": 71,
+          "score": 46.478873239436616,
+          "result_sha256": "9544ef0243b3c5544dfe30888665919d23c6c8fd3e8cc8e17ae825e3370dc679"
+        }
+      ]
+    },
+    {
+      "model": "llama1b",
+      "method": "Medusa",
+      "task": "cola",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 1043,
+          "score": 79.29050814956855,
+          "result_sha256": "4c6e10ffb5e5da7053eff3dfcee3e9c207522d887f4635faa35744ada6ad05ab"
+        },
+        {
+          "seed": 42,
+          "questions": 1043,
+          "score": 78.8111217641419,
+          "result_sha256": "1bd4fa0013df28dfebb23f77f877814b7100a912b14053d66862c2513377da26"
+        },
+        {
+          "seed": 123,
+          "questions": 1043,
+          "score": 80.0575263662512,
+          "result_sha256": "2d6af755d82deb982f579bf8f6a252759a0bdb0a2156c43651b6820aed03423a"
+        }
+      ]
+    },
+    {
+      "model": "llama1b",
+      "method": "Medusa",
+      "task": "mrpc",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 408,
+          "score": 77.45098039215686,
+          "result_sha256": "0dc7fdcf8b364de59408f919d78818320ff64b77c32eac8c74e69647dc475f05"
+        },
+        {
+          "seed": 456,
+          "questions": 408,
+          "score": 78.67647058823529,
+          "result_sha256": "9fbfc2afc391e8fdf241994e0f6d11c1137f4855a82fb2bdd77603c059ae2747"
+        },
+        {
+          "seed": 42,
+          "questions": 408,
+          "score": 77.69607843137256,
+          "result_sha256": "e0f49389ac94fd0a882dcbbfcaf0ebdf2f8f037b3a5e1e321a87abfcd5e34fd5"
+        }
+      ]
+    },
+    {
+      "model": "llama1b",
+      "method": "Medusa",
+      "task": "rte",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 277,
+          "score": 73.28519855595668,
+          "result_sha256": "e1ba5813ed7959e9da405d32dd24b28ec54de32bee821e5818889d483defdb87"
+        },
+        {
+          "seed": 42,
+          "questions": 277,
+          "score": 72.56317689530685,
+          "result_sha256": "4e8f863785f8040414bab83a88a20a65b648f22464f4599fc7fbafff2ce9a836"
+        },
+        {
+          "seed": 456,
+          "questions": 277,
+          "score": 71.48014440433214,
+          "result_sha256": "ecd114b26323ce66d89c54ce94e0b5f0f564e921966417e953c771224e92918a"
+        }
+      ]
+    },
+    {
+      "model": "llama1b",
+      "method": "Medusa",
+      "task": "wnli",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 71,
+          "score": 53.52112676056338,
+          "result_sha256": "b34de9cce4735c61842e7f6801163efc221dc59678316216b039c35b5f8469bc"
+        },
+        {
+          "seed": 123,
+          "questions": 71,
+          "score": 64.7887323943662,
+          "result_sha256": "38da2acfbf9fce071e764dd33ed0ca19102e31c4e84975e627e797c17602a19e"
+        },
+        {
+          "seed": 42,
+          "questions": 71,
+          "score": 52.112676056338024,
+          "result_sha256": "e3d2c4d77e5e16c213e74651eaa0e9efc0663958d2a15b8568a6bc05a938d980"
+        }
+      ]
+    },
+    {
+      "model": "llama1b",
+      "method": "Dual-MTP",
+      "task": "cola",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 1043,
+          "score": 79.96164908916586,
+          "result_sha256": "daea041f317b657e139835b714f2cac06ce1e642725dfc1a75709ec406cb3041"
+        },
+        {
+          "seed": 42,
+          "questions": 1043,
+          "score": 77.75647171620325,
+          "result_sha256": "fdf65b03ac94ea8655842e93e9de14ef2a74df07f43e327bc35bcf12583d02cc"
+        },
+        {
+          "seed": 123,
+          "questions": 1043,
+          "score": 79.96164908916586,
+          "result_sha256": "5b872752b8a9a788d4a97a48d1cf3d1cd86bc485b2bed087c3ef9eca26e8fe38"
+        }
+      ]
+    },
+    {
+      "model": "llama1b",
+      "method": "Dual-MTP",
+      "task": "mrpc",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 408,
+          "score": 79.41176470588235,
+          "result_sha256": "4c411a11fadde0ff42c9c9e34b3246c0c6db563904bc3d9e551ceed60e31d2ab"
+        },
+        {
+          "seed": 456,
+          "questions": 408,
+          "score": 78.43137254901961,
+          "result_sha256": "bbe1a7202ba857066f91c70a1d9784bd8ac257b605ae96fd684aa8fbac09ae6c"
+        },
+        {
+          "seed": 42,
+          "questions": 408,
+          "score": 83.82352941176471,
+          "result_sha256": "313228d636c87e675dccde1e5b40aed70c6247af4df5c1c10a77449f5660fbd8"
+        }
+      ]
+    },
+    {
+      "model": "llama1b",
+      "method": "Dual-MTP",
+      "task": "rte",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 277,
+          "score": 73.28519855595668,
+          "result_sha256": "b0ed09a2ebe7da9113aa703eb6904c80d80c9e4f0285803366ff85ee18e2762e"
+        },
+        {
+          "seed": 42,
+          "questions": 277,
+          "score": 70.3971119133574,
+          "result_sha256": "68ef2adbb682f5152a72c2e384a1d681aa8234f2e4400328428290c601334087"
+        },
+        {
+          "seed": 456,
+          "questions": 277,
+          "score": 71.11913357400722,
+          "result_sha256": "175c07c40782cb6d6043832180d6c8c6cccd6eee8c3c2426eddf534439cb4a0e"
+        }
+      ]
+    },
+    {
+      "model": "llama1b",
+      "method": "Dual-MTP",
+      "task": "wnli",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 71,
+          "score": 46.478873239436616,
+          "result_sha256": "333558d366c8815d32984b5ced2b62ddce2b0b3ffc6b8b187a7b81afb1ea6ebe"
+        },
+        {
+          "seed": 123,
+          "questions": 71,
+          "score": 63.38028169014085,
+          "result_sha256": "8d8d08a774db83b788e8487280ea6ae3fbbd61ff57ce27bf050bb390792d88ae"
+        },
+        {
+          "seed": 42,
+          "questions": 71,
+          "score": 49.29577464788733,
+          "result_sha256": "b650f50f5ca1f747c2da6c07f393a3d474f384c3f0369694732594d1d887f0aa"
+        }
+      ]
+    },
+    {
+      "model": "qwen1.5b",
+      "method": "Base",
+      "task": "cola",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 1043,
+          "score": 81.5915627996165,
+          "result_sha256": "c097a2e95e748de9574e6dd07a219cb323fe4ff95a71c4120051196eff7b5397"
+        },
+        {
+          "seed": 42,
+          "questions": 1043,
+          "score": 81.11217641418985,
+          "result_sha256": "7a141e48bf1c7f51657a75161439c6c83d675fdeb7de86e16843226352cd3ecc"
+        },
+        {
+          "seed": 123,
+          "questions": 1043,
+          "score": 82.2627037392138,
+          "result_sha256": "9f1ff7f1a2943cc5e26f2b52e1f640deb8fd6760b6ee8cc2b9fed7051e431a95"
+        }
+      ]
+    },
+    {
+      "model": "qwen1.5b",
+      "method": "Base",
+      "task": "mrpc",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 408,
+          "score": 80.63725490196079,
+          "result_sha256": "a9564107eb00d08b34b06edef5e6b6dbe8746f2f61f0fdfbfb77e117905f6ca3"
+        },
+        {
+          "seed": 456,
+          "questions": 408,
+          "score": 84.31372549019608,
+          "result_sha256": "506f866fa0fb883903dce2db6717c5e01548617c108b004612b5528478394aec"
+        },
+        {
+          "seed": 42,
+          "questions": 408,
+          "score": 82.1078431372549,
+          "result_sha256": "eea0801837c6497f04d56a8a597b4e91f9c309ab67d57b44f174e971e569e897"
+        }
+      ]
+    },
+    {
+      "model": "qwen1.5b",
+      "method": "Base",
+      "task": "rte",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 277,
+          "score": 77.9783393501805,
+          "result_sha256": "4c88c104f7e35e956edcced5ebf95f1440e2feb058f5147a94408dda2d7bf2d7"
+        },
+        {
+          "seed": 42,
+          "questions": 277,
+          "score": 78.70036101083032,
+          "result_sha256": "fc479359cd56a4a175f50da3e7f4f2348b73af65cd41013ee8560f7a8b801777"
+        },
+        {
+          "seed": 456,
+          "questions": 277,
+          "score": 80.50541516245488,
+          "result_sha256": "1544b002e5b1d20d031510942eef9540fce1e12b1558aa81b4b631027192396c"
+        }
+      ]
+    },
+    {
+      "model": "qwen1.5b",
+      "method": "Base",
+      "task": "wnli",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 71,
+          "score": 56.33802816901409,
+          "result_sha256": "ed71c207cfe51eaa68d181c8417d4c08937328e5d3f5a951ce2c418cad98da56"
+        },
+        {
+          "seed": 123,
+          "questions": 71,
+          "score": 50.70422535211267,
+          "result_sha256": "0f7472f42d6cdd334291078d7443ffdc99953dbb56d072ea2652c69aa7c3965d"
+        },
+        {
+          "seed": 42,
+          "questions": 71,
+          "score": 60.56338028169014,
+          "result_sha256": "b201e6f057819080c5da24fad29b7422367da7779fea236256601923a35d3a37"
+        }
+      ]
+    },
+    {
+      "model": "qwen1.5b",
+      "method": "MTP",
+      "task": "cola",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 1043,
+          "score": 82.74209012464046,
+          "result_sha256": "515b74871f45a7e93ae9313e9596593dc3de5005775a9d0a9a248bd03d8abdcc"
+        },
+        {
+          "seed": 42,
+          "questions": 1043,
+          "score": 82.16682646212847,
+          "result_sha256": "3df1110d3917ca9b444cf6f8d4857a3e839050d513cde911f93fa400a616c32f"
+        },
+        {
+          "seed": 123,
+          "questions": 1043,
+          "score": 82.35858101629914,
+          "result_sha256": "f766ddb58444b0b3ab06795658487e29db715fac9e94068cbfbe241754ebcc9e"
+        }
+      ]
+    },
+    {
+      "model": "qwen1.5b",
+      "method": "MTP",
+      "task": "mrpc",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 408,
+          "score": 82.35294117647058,
+          "result_sha256": "8f1705ad83bfaff5e734b176dd50ae3b318cbd02fbaf1dbff8bcaf0f98134e63"
+        },
+        {
+          "seed": 456,
+          "questions": 408,
+          "score": 84.31372549019608,
+          "result_sha256": "ffd7dd84f0e2c8239635152177c4b4ecf1ec04a7e07e0ff5808b5e524a6731f0"
+        },
+        {
+          "seed": 42,
+          "questions": 408,
+          "score": 83.33333333333334,
+          "result_sha256": "9aa254abd785263e9111d619c35a4fc01b1016c1231efe27e0aeafd8862cc7e6"
+        }
+      ]
+    },
+    {
+      "model": "qwen1.5b",
+      "method": "MTP",
+      "task": "rte",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 277,
+          "score": 79.42238267148014,
+          "result_sha256": "fd1048b5edff6397de189ac019d88201ffbf30366a68c02b104911aa4994cb6c"
+        },
+        {
+          "seed": 42,
+          "questions": 277,
+          "score": 78.70036101083032,
+          "result_sha256": "3c5b1a4345a50d3922c8e92e82c780703de2204dc7591533128ff29d26655193"
+        },
+        {
+          "seed": 456,
+          "questions": 277,
+          "score": 81.2274368231047,
+          "result_sha256": "8c698ee1cda153906f424e8b4528ed2a086622952e19609b731f627d7a62b630"
+        }
+      ]
+    },
+    {
+      "model": "qwen1.5b",
+      "method": "MTP",
+      "task": "wnli",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 71,
+          "score": 57.74647887323944,
+          "result_sha256": "b1ed423cef4505de96dab823bc8ab4a338fa2eb0fac9f86aa7eeb7aa9ea7759a"
+        },
+        {
+          "seed": 123,
+          "questions": 71,
+          "score": 49.29577464788733,
+          "result_sha256": "7fbe3a4585e1bacdfe26089b52ea61ed3c218b6ed6d3fb9c75a7e58798d61c92"
+        },
+        {
+          "seed": 42,
+          "questions": 71,
+          "score": 59.154929577464785,
+          "result_sha256": "f0b1a9a28b7f126b8b895ac90d9289c636eb2df6ec7307b2fd418cd8abf088a3"
+        }
+      ]
+    },
+    {
+      "model": "qwen1.5b",
+      "method": "Medusa",
+      "task": "cola",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 1043,
+          "score": 81.49568552253116,
+          "result_sha256": "bf34b930a8e4d9681218281ca1c5e1c968cdf670381515d8dd7930e92b57820c"
+        },
+        {
+          "seed": 42,
+          "questions": 1043,
+          "score": 82.16682646212847,
+          "result_sha256": "053e585916f0ec7289732baa252721630f52283d8f6e4e1a5dd4c005e25bc7fb"
+        },
+        {
+          "seed": 123,
+          "questions": 1043,
+          "score": 82.45445829338448,
+          "result_sha256": "849ca945da1742d607d1dedbf11636b8da9e0fd43886fb92c9489f698e17eb5b"
+        }
+      ]
+    },
+    {
+      "model": "qwen1.5b",
+      "method": "Medusa",
+      "task": "mrpc",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 408,
+          "score": 82.59803921568627,
+          "result_sha256": "022ab3f3383745b798b707304f54ce9279a02ec8f798657bfaac025d32cf299f"
+        },
+        {
+          "seed": 456,
+          "questions": 408,
+          "score": 84.55882352941177,
+          "result_sha256": "019f3a71f6d78c6aceaddffbe754153c7d16c9f359b64dae83e9ea86d13fcd10"
+        },
+        {
+          "seed": 42,
+          "questions": 408,
+          "score": 83.57843137254902,
+          "result_sha256": "6ed77182143db3dcf120a3a642cdeb6b38566675d5ef7557dcd2fe9ae62a93eb"
+        }
+      ]
+    },
+    {
+      "model": "qwen1.5b",
+      "method": "Medusa",
+      "task": "rte",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 277,
+          "score": 77.9783393501805,
+          "result_sha256": "704158ffbbc8a7b170662d772d28a4fa7f3b2c6c704f421250d6919eadb09fc2"
+        },
+        {
+          "seed": 42,
+          "questions": 277,
+          "score": 77.25631768953069,
+          "result_sha256": "da3038785631f9be5da30293b35b67561344e7c520d2d4e12d917b9f9d7d9b5e"
+        },
+        {
+          "seed": 456,
+          "questions": 277,
+          "score": 81.2274368231047,
+          "result_sha256": "c725adaacfca6759307f2180a5f086e8158ab3c640d1d18a0791e89fe4b64d19"
+        }
+      ]
+    },
+    {
+      "model": "qwen1.5b",
+      "method": "Medusa",
+      "task": "wnli",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 71,
+          "score": 57.74647887323944,
+          "result_sha256": "327242da08d83c9fd0bfad93afe44263c8d8ddf0d32c6606fbdda791b9d08c68"
+        },
+        {
+          "seed": 123,
+          "questions": 71,
+          "score": 54.929577464788736,
+          "result_sha256": "86fdcde6e859d6be175c42894024ff3df394294bafd204b9db396e2200cb018d"
+        },
+        {
+          "seed": 42,
+          "questions": 71,
+          "score": 59.154929577464785,
+          "result_sha256": "b6f97c0119011283a0665c124b2bd4a4347741d25dc76dcd4819e992238bcfd7"
+        }
+      ]
+    },
+    {
+      "model": "qwen1.5b",
+      "method": "Dual-MTP",
+      "task": "cola",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 1043,
+          "score": 82.35858101629914,
+          "result_sha256": "15f22f32de9c0a8036b82e98837dd722d07b60711d0fe5164d09d2a5921eca11"
+        },
+        {
+          "seed": 42,
+          "questions": 1043,
+          "score": 82.74209012464046,
+          "result_sha256": "4c91f8f153fe1f94a872befbc6ca7db2bb22d9b0f9f74e19d8a9e3f9c3d78133"
+        },
+        {
+          "seed": 123,
+          "questions": 1043,
+          "score": 83.02972195589645,
+          "result_sha256": "51c25fdc80879ec548dd2a8901dabd1d8e0437774e0ef5d03def2bb54956dcb9"
+        }
+      ]
+    },
+    {
+      "model": "qwen1.5b",
+      "method": "Dual-MTP",
+      "task": "mrpc",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 408,
+          "score": 83.08823529411765,
+          "result_sha256": "dc8407fabefa6aed7929eed2ef16083382cf1898579674c05bf2b92c8ff14ccf"
+        },
+        {
+          "seed": 456,
+          "questions": 408,
+          "score": 84.31372549019608,
+          "result_sha256": "d1df8384eac9b5ce44fcebfb940debc7a400b19d77387cd313055d69393fb50a"
+        },
+        {
+          "seed": 42,
+          "questions": 408,
+          "score": 82.84313725490196,
+          "result_sha256": "66c159f194e485728c86e081e3890c86373c8f577737bae1f45550e75f53ccb9"
+        }
+      ]
+    },
+    {
+      "model": "qwen1.5b",
+      "method": "Dual-MTP",
+      "task": "rte",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 277,
+          "score": 78.70036101083032,
+          "result_sha256": "35c5c86836951d3fd756c61d8a3efe0fc29f2c74a4bbd948fbaf3c59fa44c750"
+        },
+        {
+          "seed": 42,
+          "questions": 277,
+          "score": 79.42238267148014,
+          "result_sha256": "06be443e477c62058cda4776aabf0de3412a54585939db1d10fa6f2863dddd56"
+        },
+        {
+          "seed": 456,
+          "questions": 277,
+          "score": 81.2274368231047,
+          "result_sha256": "c9df5b3408e6dc9f54c370285f7293d5f507a15d7ef27b20261366cda4dcb69e"
+        }
+      ]
+    },
+    {
+      "model": "qwen1.5b",
+      "method": "Dual-MTP",
+      "task": "wnli",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 71,
+          "score": 57.74647887323944,
+          "result_sha256": "1efde0b4b59422bd6fd5d32e9d628713663037321da9ca3d25cf151da51004c2"
+        },
+        {
+          "seed": 123,
+          "questions": 71,
+          "score": 47.88732394366197,
+          "result_sha256": "c8c35a71556ffe4079d8765a7e0ef2ef5b35f6c6aae51e95325a75520b3e0ced"
+        },
+        {
+          "seed": 42,
+          "questions": 71,
+          "score": 60.56338028169014,
+          "result_sha256": "03262fe23e4593776f5d112cad32d93f9d42ecff4a12822b23c867da98fc3ee9"
+        }
+      ]
+    },
+    {
+      "model": "deepseek7b",
+      "method": "Base",
+      "task": "cola",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 1043,
+          "score": 60.21093000958773,
+          "result_sha256": "09b9a023c5ccc330eefc4a131575854d7d9a304879b741ed4de7ed97956e42a1"
+        },
+        {
+          "seed": 42,
+          "questions": 1043,
+          "score": 60.11505273250239,
+          "result_sha256": "3e3a1b9fff67aa0284a0a11cc1ca63726a0d76038e6e6724e50771da027297a8"
+        },
+        {
+          "seed": 123,
+          "questions": 1043,
+          "score": 61.3614573346117,
+          "result_sha256": "dc8b4796aec29c95ec810f4fe3df816cfd38d87cf684d3853992d3eb5d2cbae9"
+        }
+      ]
+    },
+    {
+      "model": "deepseek7b",
+      "method": "Base",
+      "task": "mrpc",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 408,
+          "score": 38.72549019607843,
+          "result_sha256": "8329ac0089ab13c46c64c99a49be325ec776887026d8c8125de3e95ff09ee9a6"
+        },
+        {
+          "seed": 456,
+          "questions": 408,
+          "score": 38.48039215686275,
+          "result_sha256": "4188eb94fbe9ad5299240f6ac664964cd88b3fd69ece4f3eece9b58365f0645b"
+        },
+        {
+          "seed": 42,
+          "questions": 408,
+          "score": 38.23529411764706,
+          "result_sha256": "9a3551c60088cc365362892629fd7b830ceb0c6d173168f37d947575478e5b18"
+        }
+      ]
+    },
+    {
+      "model": "deepseek7b",
+      "method": "Base",
+      "task": "rte",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 277,
+          "score": 56.317689530685925,
+          "result_sha256": "f84bcc56155e569201139fedf74601971913afdd76d736a981d31e24850b00dc"
+        },
+        {
+          "seed": 42,
+          "questions": 277,
+          "score": 53.79061371841155,
+          "result_sha256": "67927b1368dfd4432d94df99f8c2234867f8f768083c731fdb51995b9d84dd15"
+        },
+        {
+          "seed": 456,
+          "questions": 277,
+          "score": 51.26353790613718,
+          "result_sha256": "7ee7130e7577b71f342a74c8a6d7ffaa1907d87f496242c52cf4e655ecdf1026"
+        }
+      ]
+    },
+    {
+      "model": "deepseek7b",
+      "method": "Base",
+      "task": "wnli",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 71,
+          "score": 54.929577464788736,
+          "result_sha256": "6ee116e5b640f4bf6b9bc4e7384210824727d4c435a24cb96ed07a9004ef2e3f"
+        },
+        {
+          "seed": 123,
+          "questions": 71,
+          "score": 57.74647887323944,
+          "result_sha256": "7b202ae5f2c8590f44393ce77f1eb2b9a2bd125384c4958a4deb493cc1b48dd7"
+        },
+        {
+          "seed": 42,
+          "questions": 71,
+          "score": 57.74647887323944,
+          "result_sha256": "4aecd09775c1c91cca179cb386e8394af4fd69808c282984c16ecbc83c106ab9"
+        }
+      ]
+    },
+    {
+      "model": "deepseek7b",
+      "method": "MTP",
+      "task": "cola",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 1043,
+          "score": 53.30776605944392,
+          "result_sha256": "edb7bd3096fce4cfb143567e6fc2f972cf50caee8342210402f75090bb03a522"
+        },
+        {
+          "seed": 42,
+          "questions": 1043,
+          "score": 56.08820709491851,
+          "result_sha256": "5373ac1c3bb7951e58bf528c23dd68987be34493a8f0687d2122acf9894c9820"
+        },
+        {
+          "seed": 123,
+          "questions": 1043,
+          "score": 55.129434324065194,
+          "result_sha256": "aa97a209114240e05f161e26cef6e060c3b21198e66cf3bf1d47db728e4f5dac"
+        }
+      ]
+    },
+    {
+      "model": "deepseek7b",
+      "method": "MTP",
+      "task": "mrpc",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 408,
+          "score": 52.20588235294118,
+          "result_sha256": "1fd6072997da09b91bb84ed11d078e40a3fe9a325ffa377e172d067e6416f8b8"
+        },
+        {
+          "seed": 456,
+          "questions": 408,
+          "score": 52.450980392156865,
+          "result_sha256": "4d72700ff711250d03b485956c8b322d0d8eef1d44828b95e3d9c6514eafa7e7"
+        },
+        {
+          "seed": 42,
+          "questions": 408,
+          "score": 53.431372549019606,
+          "result_sha256": "4fc2d3e0b63c2a82051ff4a22c075950b418d3d9695b03ee981540d848418aa1"
+        }
+      ]
+    },
+    {
+      "model": "deepseek7b",
+      "method": "MTP",
+      "task": "rte",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 277,
+          "score": 60.64981949458483,
+          "result_sha256": "998bfc4e645a82fdd2129fc29f3943d18123c1bff8ad44ff657e54bc232fdfdf"
+        },
+        {
+          "seed": 42,
+          "questions": 277,
+          "score": 57.761732851985556,
+          "result_sha256": "e8ba61620ade60a6e1594e86d02f9fd5c9609e801dd5cb00a1d1e719820543bd"
+        },
+        {
+          "seed": 456,
+          "questions": 277,
+          "score": 54.87364620938629,
+          "result_sha256": "7a448e44eddc1b6220d2867f8647b2b55edc6d9b630337a2846b2351d012c264"
+        }
+      ]
+    },
+    {
+      "model": "deepseek7b",
+      "method": "MTP",
+      "task": "wnli",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 71,
+          "score": 57.74647887323944,
+          "result_sha256": "4270ca3243632892d11f513e1073eb1d53c41d629620eea3ee86bdbdbd00888c"
+        },
+        {
+          "seed": 123,
+          "questions": 71,
+          "score": 54.929577464788736,
+          "result_sha256": "c56d55a3c727fc0f394939f36ad5274b6476c35edbf9baf100ce9b287b2110f1"
+        },
+        {
+          "seed": 42,
+          "questions": 71,
+          "score": 54.929577464788736,
+          "result_sha256": "973842c24b3eb2c55d93d9b2fa6e42d3446f1aec98af6b02d3ef0a299b316814"
+        }
+      ]
+    },
+    {
+      "model": "deepseek7b",
+      "method": "Medusa",
+      "task": "cola",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 1043,
+          "score": 60.40268456375839,
+          "result_sha256": "4f8c9a6d715a2e828b65445137d3528d8d74451c0d17bd524cabc388b0e7a7ab"
+        },
+        {
+          "seed": 42,
+          "questions": 1043,
+          "score": 60.88207094918504,
+          "result_sha256": "0f6ec08853f2b5aad006617641ad23b3a8fb6bf571ed23eb63fb6a582527b855"
+        },
+        {
+          "seed": 123,
+          "questions": 1043,
+          "score": 58.67689357622243,
+          "result_sha256": "fc375d000b9d57d835e2c03524765a413c4b82a3332b451355b7a1eda4c4938b"
+        }
+      ]
+    },
+    {
+      "model": "deepseek7b",
+      "method": "Medusa",
+      "task": "mrpc",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 408,
+          "score": 52.450980392156865,
+          "result_sha256": "3966daad9f63d9c4803b2b1ae8384167d830f05a2160e5cc54f8676c5d95f744"
+        },
+        {
+          "seed": 456,
+          "questions": 408,
+          "score": 55.14705882352941,
+          "result_sha256": "8d06c1a639d29d09cd15f43290bb462d4b7479be5ee6477510079dff3653afce"
+        },
+        {
+          "seed": 42,
+          "questions": 408,
+          "score": 51.470588235294116,
+          "result_sha256": "9c74d250d94c011c7c0c6d969dbe7b1474c3f5bc2122ec1ef3a1ff21a74967dc"
+        }
+      ]
+    },
+    {
+      "model": "deepseek7b",
+      "method": "Medusa",
+      "task": "rte",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 277,
+          "score": 50.18050541516246,
+          "result_sha256": "b70c7247c90cae53a26151143dca0120d6d8f99388d3ecdd88d2401b3ee43522"
+        },
+        {
+          "seed": 42,
+          "questions": 277,
+          "score": 45.12635379061371,
+          "result_sha256": "250aec944f3afb59e5dfab591d7f82daa431ea2b3ea2db0470912f0116257d67"
+        },
+        {
+          "seed": 456,
+          "questions": 277,
+          "score": 44.765342960288805,
+          "result_sha256": "3b7b49c6a9f0501d7a5708ef4e063f2a6bc46cd3cf3fef9bb13ba6653b1650b0"
+        }
+      ]
+    },
+    {
+      "model": "deepseek7b",
+      "method": "Medusa",
+      "task": "wnli",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 71,
+          "score": 54.929577464788736,
+          "result_sha256": "a583413b18e88d4fd246b274dcb352d3615f908ba6beb198169f2219d8610058"
+        },
+        {
+          "seed": 123,
+          "questions": 71,
+          "score": 53.52112676056338,
+          "result_sha256": "01f3952c89565e71533167eb2cfd420daf98eda12b9ecba0a592e40cd4b6e188"
+        },
+        {
+          "seed": 42,
+          "questions": 71,
+          "score": 56.33802816901409,
+          "result_sha256": "0d992a3fba97f7d5a83efef0909875ce0cbc245c07fc1b11c5013cd41059d6bb"
+        }
+      ]
+    },
+    {
+      "model": "deepseek7b",
+      "method": "Dual-MTP",
+      "task": "cola",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 1043,
+          "score": 70.56567593480345,
+          "result_sha256": "3c4e508c1dce8b68157a8641847a0893bbb1a8c57b12ce03d256ce76dae3c2a2"
+        },
+        {
+          "seed": 42,
+          "questions": 1043,
+          "score": 70.75743048897411,
+          "result_sha256": "0857275154e08256e4a04b4aafd4934fb661ac7502bce88a0a41536a96de93c7"
+        },
+        {
+          "seed": 123,
+          "questions": 1043,
+          "score": 69.70278044103547,
+          "result_sha256": "c79afea20d08397f62629cbd59500081d308f7406a5a740fdac6bc0230ed1a45"
+        }
+      ]
+    },
+    {
+      "model": "deepseek7b",
+      "method": "Dual-MTP",
+      "task": "mrpc",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 408,
+          "score": 49.754901960784316,
+          "result_sha256": "dd75541df87fbbae64a2f0a5afe6e329ad44269c3f79d0e34504f2547c353062"
+        },
+        {
+          "seed": 456,
+          "questions": 408,
+          "score": 51.71568627450981,
+          "result_sha256": "1c24930dc0bfe12fb816af8c234266a9b66aa5a3d862e2d792ad1505efedb959"
+        },
+        {
+          "seed": 42,
+          "questions": 408,
+          "score": 49.26470588235294,
+          "result_sha256": "49f677f72f98db2330bb80c03c1e365ad59d1b7b667b842dd0dc0323182fc77a"
+        }
+      ]
+    },
+    {
+      "model": "deepseek7b",
+      "method": "Dual-MTP",
+      "task": "rte",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 277,
+          "score": 62.8158844765343,
+          "result_sha256": "c63848299a9629e91ec7010cbcaec24555b334e78e269247609a627e9d87e70b"
+        },
+        {
+          "seed": 42,
+          "questions": 277,
+          "score": 59.92779783393502,
+          "result_sha256": "2275faede207938553163fed73fcd636bb0d4effe4d3cfc29449be66e233eaac"
+        },
+        {
+          "seed": 456,
+          "questions": 277,
+          "score": 55.23465703971119,
+          "result_sha256": "733574bbab31db4f28a7255ff05ebe41194f2737624629daaed4149a4e011b8f"
+        }
+      ]
+    },
+    {
+      "model": "deepseek7b",
+      "method": "Dual-MTP",
+      "task": "wnli",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 71,
+          "score": 57.74647887323944,
+          "result_sha256": "4bd4b76b089979c14ab3adb261031db90822b18b634fd319a9240625d3407a51"
+        },
+        {
+          "seed": 123,
+          "questions": 71,
+          "score": 54.929577464788736,
+          "result_sha256": "3c50811879bad58163d9a01edc4e3d11e2365fc7a818f809917fe21bc1008a64"
+        },
+        {
+          "seed": 42,
+          "questions": 71,
+          "score": 56.33802816901409,
+          "result_sha256": "2296a3162baa381a8905e351a420ef2bea6e71aeecf019a6a05500185d706f5f"
+        }
+      ]
+    },
+    {
+      "model": "qwen7b",
+      "method": "Base",
+      "task": "cola",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 1043,
+          "score": 73.5378715244487,
+          "result_sha256": "0d371ccaf61c24d470fa593838c29d38057dc0805aa50a1f4c8c04a935fcc93e"
+        },
+        {
+          "seed": 42,
+          "questions": 1043,
+          "score": 73.63374880153404,
+          "result_sha256": "8502e46fe4763589952dcb487e91a4b6079e9c5440c7bafdf8849c6402b26d73"
+        },
+        {
+          "seed": 123,
+          "questions": 1043,
+          "score": 85.23489932885906,
+          "result_sha256": "0c3b0b370db7d78b7ac6acf75116d48d0b1b2cf0ac2308780713237cd0540bad"
+        }
+      ]
+    },
+    {
+      "model": "qwen7b",
+      "method": "Base",
+      "task": "mrpc",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 408,
+          "score": 84.31372549019608,
+          "result_sha256": "397f8ec13c59532daac8bcb9292e0e19ac80e9d9b440b343e377ba9142c17c18"
+        },
+        {
+          "seed": 456,
+          "questions": 408,
+          "score": 82.35294117647058,
+          "result_sha256": "72e3829c86466e7c9cbb15993e4ae57dc2076359cd5f4a391cfeff361b5bfc7d"
+        },
+        {
+          "seed": 42,
+          "questions": 408,
+          "score": 82.35294117647058,
+          "result_sha256": "a19d796b24493473b8f3d939d08b34541c9c2df9f9bd6e3b2ba2e995efd5956f"
+        }
+      ]
+    },
+    {
+      "model": "qwen7b",
+      "method": "Base",
+      "task": "rte",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 277,
+          "score": 87.72563176895306,
+          "result_sha256": "3faddf5d92132f702ba573ca1e66fba54b30d1893822cedaec9247c6bdb6c576"
+        },
+        {
+          "seed": 42,
+          "questions": 277,
+          "score": 87.72563176895306,
+          "result_sha256": "144b769b6501750025f8bc323c6ef08684cf9b94f0945d89dcdd7cdc254f7b67"
+        },
+        {
+          "seed": 456,
+          "questions": 277,
+          "score": 90.25270758122743,
+          "result_sha256": "d950b85dba471c968c555e7c922d1f56ad4b5e530444a5ed162782b592434c69"
+        }
+      ]
+    },
+    {
+      "model": "qwen7b",
+      "method": "Base",
+      "task": "wnli",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 71,
+          "score": 76.05633802816901,
+          "result_sha256": "8642d1d13935c8156b816ff499583a6879761152654c6c73856381731c049760"
+        },
+        {
+          "seed": 123,
+          "questions": 71,
+          "score": 76.05633802816901,
+          "result_sha256": "29ed6c3d5cdb460552c89c7f6f035f767176afb21da36106fc1b862bf90a3f19"
+        },
+        {
+          "seed": 42,
+          "questions": 71,
+          "score": 71.83098591549296,
+          "result_sha256": "2b01b65925e1d243b5ec2206502e2c8f5e0eaa43efc5490860d01d0d4d0b4fab"
+        }
+      ]
+    },
+    {
+      "model": "qwen7b",
+      "method": "MTP",
+      "task": "cola",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 1043,
+          "score": 73.63374880153404,
+          "result_sha256": "8b6bce18d88efa3e87e751af4432872c486d49dac927abb1bb9d1442d02301bd"
+        },
+        {
+          "seed": 42,
+          "questions": 1043,
+          "score": 84.75551294343241,
+          "result_sha256": "21d475f1dda012ebb9139a9cb19cd2c093cf39bddd6398b79eafe87294d9f24f"
+        },
+        {
+          "seed": 123,
+          "questions": 1043,
+          "score": 73.63374880153404,
+          "result_sha256": "40ab62dc738e7d7484b9547f57e1c9b9c8793527ba9934b79d5887dc9de9517c"
+        }
+      ]
+    },
+    {
+      "model": "qwen7b",
+      "method": "MTP",
+      "task": "mrpc",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 408,
+          "score": 86.27450980392157,
+          "result_sha256": "36d88db2d26fe7c729b9b021d6a4a2ee70cc870a287672b9f8c9e99438124cc8"
+        },
+        {
+          "seed": 456,
+          "questions": 408,
+          "score": 84.06862745098039,
+          "result_sha256": "29fdb894b5d0cc3bc54015ef525eb4a4af8329b53d5c6570f78fd2989f34fc85"
+        },
+        {
+          "seed": 42,
+          "questions": 408,
+          "score": 83.57843137254902,
+          "result_sha256": "431bb9ced0295fe9046d7deefa4dbd2b8727ccf9930a338ce55be0907d5ea41b"
+        }
+      ]
+    },
+    {
+      "model": "qwen7b",
+      "method": "MTP",
+      "task": "rte",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 277,
+          "score": 88.8086642599278,
+          "result_sha256": "5e0aef1c79f61081503be07d245cec7898f581f1e397dd8db66997874aed2629"
+        },
+        {
+          "seed": 42,
+          "questions": 277,
+          "score": 89.53068592057761,
+          "result_sha256": "5d945f63303453688cbf2b025945c3a159861145bf30307d6a85c32df250ceeb"
+        },
+        {
+          "seed": 456,
+          "questions": 277,
+          "score": 89.53068592057761,
+          "result_sha256": "def52190697f05effe010ad9a6fe9e926f1487cacb0dfd2b37c5eb49e74a2873"
+        }
+      ]
+    },
+    {
+      "model": "qwen7b",
+      "method": "MTP",
+      "task": "wnli",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 71,
+          "score": 78.87323943661971,
+          "result_sha256": "83b51beabb728b7c77cb2fbd89b08d95c6abaed5850f3e349f4bcca4ee964219"
+        },
+        {
+          "seed": 123,
+          "questions": 71,
+          "score": 81.69014084507043,
+          "result_sha256": "fe9132f775e7e2170d5b071cd4927864e522d45d3b2f20e93b25f6d7f6ef2f24"
+        },
+        {
+          "seed": 42,
+          "questions": 71,
+          "score": 73.23943661971832,
+          "result_sha256": "ff0f34b0d8244f68c30f2d2e3635c4dd378d4bafef7b06817f117020bd362753"
+        }
+      ]
+    },
+    {
+      "model": "qwen7b",
+      "method": "Medusa",
+      "task": "cola",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 1043,
+          "score": 86.28954937679771,
+          "result_sha256": "229e8612a2df1e61ae8f729f9a826372782af714b06b4e649141ca1bd8991a89"
+        },
+        {
+          "seed": 42,
+          "questions": 1043,
+          "score": 86.19367209971237,
+          "result_sha256": "f6acdb75ba45ee824887d01b0aebaed23fce692a251ce363b98326b3a1024e89"
+        },
+        {
+          "seed": 123,
+          "questions": 1043,
+          "score": 85.61840843720039,
+          "result_sha256": "808afa7efcad516edd573108edfc71d1c45868193981e02dc1478c26f6503456"
+        }
+      ]
+    },
+    {
+      "model": "qwen7b",
+      "method": "Medusa",
+      "task": "mrpc",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 408,
+          "score": 85.5392156862745,
+          "result_sha256": "a9150df02c4292d967445d259b81a4ace4debe5156ed2f7eee1820b7768bbe1b"
+        },
+        {
+          "seed": 456,
+          "questions": 408,
+          "score": 86.51960784313727,
+          "result_sha256": "ed19a2968c5ae3cb32c159eaee2ddab558c92ee5ac110fafbb09a5f91333242f"
+        },
+        {
+          "seed": 42,
+          "questions": 408,
+          "score": 86.27450980392157,
+          "result_sha256": "d1612cb4c0e01b6decdafdd8f3dd00c6a3a5670775686792e2d94441c96bcd78"
+        }
+      ]
+    },
+    {
+      "model": "qwen7b",
+      "method": "Medusa",
+      "task": "rte",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 277,
+          "score": 88.8086642599278,
+          "result_sha256": "5641bfa118226ea1682e9ca96402cea89df258f5b39d5a5e98b3c03fcdf368b4"
+        },
+        {
+          "seed": 42,
+          "questions": 277,
+          "score": 89.16967509025271,
+          "result_sha256": "cfeb81be27c3a77703bd0b7271a873b9e044677b873699150f2db352be1d2d16"
+        },
+        {
+          "seed": 456,
+          "questions": 277,
+          "score": 90.97472924187726,
+          "result_sha256": "03d2e6e9937b0ea2e6a1f102c3463609593def432c0d38e4960e187e598f0066"
+        }
+      ]
+    },
+    {
+      "model": "qwen7b",
+      "method": "Medusa",
+      "task": "wnli",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 71,
+          "score": 77.46478873239437,
+          "result_sha256": "bc722bf6fbf5f4b0374829a84fe494307b9af64531bda4b531c1017b8cd14e02"
+        },
+        {
+          "seed": 123,
+          "questions": 71,
+          "score": 77.46478873239437,
+          "result_sha256": "cf534a958b491ae2c97029f30b53b09339d2bfb4b94dec46bfca836a35a20bf0"
+        },
+        {
+          "seed": 42,
+          "questions": 71,
+          "score": 71.83098591549296,
+          "result_sha256": "ced80707d13cc88c09a126661cb404976516a6f1fe5c235e5595e9dd88e7b3e2"
+        }
+      ]
+    },
+    {
+      "model": "qwen7b",
+      "method": "Dual-MTP",
+      "task": "cola",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 1043,
+          "score": 85.61840843720039,
+          "result_sha256": "6123c5dad117c612317cb850f97f1b35d49ef998f65d56df2caa9e3e3a2de8bd"
+        },
+        {
+          "seed": 42,
+          "questions": 1043,
+          "score": 85.3307766059444,
+          "result_sha256": "e34cf9456a1faa381a80dc79b7094ba0efa2fcfe84a585ec14416191b87e0e5f"
+        },
+        {
+          "seed": 123,
+          "questions": 1043,
+          "score": 85.0431447746884,
+          "result_sha256": "5cc9452e89cf663b5741fa486678f6ce0bcd49a1462a12f7db765de604d7b574"
+        }
+      ]
+    },
+    {
+      "model": "qwen7b",
+      "method": "Dual-MTP",
+      "task": "mrpc",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 408,
+          "score": 86.51960784313727,
+          "result_sha256": "c5b03775e56c0814dd40869b7052d1e14d65c7a430cedc00105d208cf3d98d09"
+        },
+        {
+          "seed": 456,
+          "questions": 408,
+          "score": 85.04901960784314,
+          "result_sha256": "4ecf7d71aaa3738c760f79e28987b70d2db10d24416514730ec7993e02a54e23"
+        },
+        {
+          "seed": 42,
+          "questions": 408,
+          "score": 84.06862745098039,
+          "result_sha256": "3b9c73be785dfed90a77355d752b5891ce79951abfc90f980985cd8c2f6c6953"
+        }
+      ]
+    },
+    {
+      "model": "qwen7b",
+      "method": "Dual-MTP",
+      "task": "rte",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 277,
+          "score": 89.16967509025271,
+          "result_sha256": "b95bd1f8a5938a0561565d1eedf9a0a00ab6ea46d879f99525d912c1631c170f"
+        },
+        {
+          "seed": 42,
+          "questions": 277,
+          "score": 89.53068592057761,
+          "result_sha256": "5d8cfa570b7190a0191c983df9b081e82b9a166c00b0c1ebe6dcfa49e229d18d"
+        },
+        {
+          "seed": 456,
+          "questions": 277,
+          "score": 90.61371841155234,
+          "result_sha256": "0605a5a9b935619a1a66f8774766038ee656e9feebc84eba807abb607550a91d"
+        }
+      ]
+    },
+    {
+      "model": "qwen7b",
+      "method": "Dual-MTP",
+      "task": "wnli",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 71,
+          "score": 81.69014084507043,
+          "result_sha256": "3af540ea8b440bbaa10201e227b100bdce3c5bb6c9a9540b98bce60ca1e76810"
+        },
+        {
+          "seed": 123,
+          "questions": 71,
+          "score": 81.69014084507043,
+          "result_sha256": "c419e84721c149361a53f3d1d4d55b641295b220217faffc4f2099eb24ed77cd"
+        },
+        {
+          "seed": 42,
+          "questions": 71,
+          "score": 77.46478873239437,
+          "result_sha256": "73fc80e20de056bca8a0988a5a818387e83a237864171b9bc12fa63bb9612b09"
+        }
+      ]
+    },
+    {
+      "model": "llama8b",
+      "method": "Base",
+      "task": "cola",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 1043,
+          "score": 85.52253116011505,
+          "result_sha256": "7312c282b24b2ff97c4cdc10643045ec3221f1aca9a11c5e7175b6681e1be014"
+        },
+        {
+          "seed": 42,
+          "questions": 1043,
+          "score": 84.46788111217641,
+          "result_sha256": "26294f6b5fb5ae3bf4d795c74d4fea0d72e8ebdf9479a3a6810ff580db797758"
+        },
+        {
+          "seed": 123,
+          "questions": 1043,
+          "score": 85.90604026845638,
+          "result_sha256": "f9326fdce9c7471fe6a10e99dc9f4c0e9f14ea7745a56449def2c6484ae4c6d0"
+        }
+      ]
+    },
+    {
+      "model": "llama8b",
+      "method": "Base",
+      "task": "mrpc",
+      "metric": "combined",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 408,
+          "score": 88.08089620028802,
+          "result_sha256": "658357eac1ebce3ef04f971ccb36a59682411ee84e1d74c127feaea819fc1727"
+        },
+        {
+          "seed": 42,
+          "questions": 408,
+          "score": 89.26845342706503,
+          "result_sha256": "b41f1b003c41e6bfe7fe7fe6b5752c26a72141f3e65bf9c80f7fc4871950cf59"
+        }
+      ]
+    },
+    {
+      "model": "llama8b",
+      "method": "Base",
+      "task": "rte",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 277,
+          "score": 87.72563176895306,
+          "result_sha256": "5179563570abad5fc35e7855e93062435875c35c39c4c5a8e19c6538fe20076f"
+        },
+        {
+          "seed": 42,
+          "questions": 277,
+          "score": 89.89169675090253,
+          "result_sha256": "b30b466634f7d4fd4c60d3ad819d299853e5fb8f38af36cc843c73333a573a26"
+        },
+        {
+          "seed": 456,
+          "questions": 277,
+          "score": 86.64259927797833,
+          "result_sha256": "00a37bb892c755ff18168fca5a125751eb3f2b427655ef119cc93cdcff63a62c"
+        }
+      ]
+    },
+    {
+      "model": "llama8b",
+      "method": "Base",
+      "task": "wnli",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 71,
+          "score": 73.23943661971832,
+          "result_sha256": "d763a5f7fddf0ad9fecc9139ce9cb0e01e609f7dbefb1c4489559462b6cf9ef8"
+        },
+        {
+          "seed": 123,
+          "questions": 71,
+          "score": 73.23943661971832,
+          "result_sha256": "5c4f547c9866fa422be6dc436751eaa33ac1f5cea42d2170e14da727f9a6353b"
+        },
+        {
+          "seed": 42,
+          "questions": 71,
+          "score": 69.01408450704226,
+          "result_sha256": "90d0c56ede437f43b8c435d17182c44936f6afd19fc50316602ae042b1ae25c2"
+        }
+      ]
+    },
+    {
+      "model": "llama8b",
+      "method": "MTP",
+      "task": "cola",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 1043,
+          "score": 85.61840843720039,
+          "result_sha256": "6755db4d074245ac1ecff39003520d4a9b5aa6f6fccdf68ff5efd76cbdbb8d91"
+        },
+        {
+          "seed": 42,
+          "questions": 1043,
+          "score": 83.79674017257909,
+          "result_sha256": "d1f06e980c7fc987c216847982b94adae4c7b067a30afa41ac2e6d283da4800e"
+        },
+        {
+          "seed": 123,
+          "questions": 1043,
+          "score": 86.0019175455417,
+          "result_sha256": "1bf7e092b5777d1b75eaac801ea450e8dd599554fb51c70580dfdfea51371483"
+        }
+      ]
+    },
+    {
+      "model": "llama8b",
+      "method": "MTP",
+      "task": "mrpc",
+      "metric": "combined",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 408,
+          "score": 88.80608175473579,
+          "result_sha256": "9ae8953d33f647965ac3bd3f85cf0dc7e492a06a43b555c7e83d057648735dda"
+        },
+        {
+          "seed": 456,
+          "questions": 408,
+          "score": 87.48170910155106,
+          "result_sha256": "3322bc92ae7d7d5e06d74144c6d7a8da400d19febf7df2940e4d3543c882ee49"
+        },
+        {
+          "seed": 42,
+          "questions": 408,
+          "score": 88.13725490196079,
+          "result_sha256": "b1faec26b3522bafd5cf66bb0791beed5ae203460d7858607774ece01450bf49"
+        }
+      ]
+    },
+    {
+      "model": "llama8b",
+      "method": "MTP",
+      "task": "rte",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 277,
+          "score": 89.89169675090253,
+          "result_sha256": "563267ea39ffa07411d3246496c261c2feab59f3efbb64df2c28ddfd64fd4348"
+        },
+        {
+          "seed": 42,
+          "questions": 277,
+          "score": 89.89169675090253,
+          "result_sha256": "b5610b281c188969f70559bdce3050eea566ac8ff56a4f3a9b3660741e7587bb"
+        },
+        {
+          "seed": 456,
+          "questions": 277,
+          "score": 87.00361010830325,
+          "result_sha256": "5157f9d26343da362451c77a35ba940ab46bb859bf9b3ee46d996394912b1fcc"
+        }
+      ]
+    },
+    {
+      "model": "llama8b",
+      "method": "MTP",
+      "task": "wnli",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 71,
+          "score": 73.23943661971832,
+          "result_sha256": "c13124f106894bba0b72689075ae135e043e326a9d86ee2b46e9870e71313a02"
+        },
+        {
+          "seed": 123,
+          "questions": 71,
+          "score": 73.23943661971832,
+          "result_sha256": "6b87be9866b6899b22000bcc83de3d73ad0d79fc3a751160960b82d691e67e5e"
+        },
+        {
+          "seed": 42,
+          "questions": 71,
+          "score": 74.64788732394366,
+          "result_sha256": "eadea470e1d590aa93f877d4910c1ad297c94fc256239a8c2fc111717814d9d5"
+        }
+      ]
+    },
+    {
+      "model": "llama8b",
+      "method": "Medusa",
+      "task": "cola",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 1043,
+          "score": 84.94726749760306,
+          "result_sha256": "a12693422b17efef316ea8e317b19fea2a0267d355530d6955f7602f4ed87a50"
+        },
+        {
+          "seed": 42,
+          "questions": 1043,
+          "score": 84.65963566634707,
+          "result_sha256": "754b979cc83eb865a976c0776382ca5fff8442ce49fb9ad92bfe1e5cb52c561d"
+        },
+        {
+          "seed": 123,
+          "questions": 1043,
+          "score": 84.46788111217641,
+          "result_sha256": "e6460719bffef8430815819fd73f6f5c1783b97defa2fe9cc18b4ef3fb5699b2"
+        }
+      ]
+    },
+    {
+      "model": "llama8b",
+      "method": "Medusa",
+      "task": "mrpc",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 408,
+          "score": 86.02941176470588,
+          "result_sha256": "a80272db6e3d1ecb56795e25fc96a0806db8493c5e5ba7dc4dbbb5eb6ca4b6dd"
+        },
+        {
+          "seed": 456,
+          "questions": 408,
+          "score": 87.74509803921569,
+          "result_sha256": "f085e922d80d414dcb9b5059c727a576edc7ba2ddef1112c332c8c416ee7b4e5"
+        },
+        {
+          "seed": 42,
+          "questions": 408,
+          "score": 86.02941176470588,
+          "result_sha256": "46f529c3523e3221c5dfdfb99905ca769ef00ffa24680836a72ff599164ea5b3"
+        }
+      ]
+    },
+    {
+      "model": "llama8b",
+      "method": "Medusa",
+      "task": "rte",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 277,
+          "score": 90.61371841155234,
+          "result_sha256": "e1c484c9d9b27d4d2ef9a8e7f582b484ffc7f2c6d21c743171080f8d6ace9281"
+        },
+        {
+          "seed": 42,
+          "questions": 277,
+          "score": 89.53068592057761,
+          "result_sha256": "42ed876d2b1ac70bb8c57aa7a8b82a2bdd2964505e4868d4798d3fc8428328d8"
+        },
+        {
+          "seed": 456,
+          "questions": 277,
+          "score": 88.8086642599278,
+          "result_sha256": "9d14342537120866630afc6535e88af6159976d2f09136aa25653e0ec6246998"
+        }
+      ]
+    },
+    {
+      "model": "llama8b",
+      "method": "Medusa",
+      "task": "wnli",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 71,
+          "score": 64.7887323943662,
+          "result_sha256": "92821cd166ae598e9a696070194f8b3893fef3af00bee71f61a1d507c523e6c2"
+        },
+        {
+          "seed": 123,
+          "questions": 71,
+          "score": 69.01408450704226,
+          "result_sha256": "14a32d653266fe8f7b318cd4a905ed536413eb587b613033de8748098251f16a"
+        },
+        {
+          "seed": 42,
+          "questions": 71,
+          "score": 60.56338028169014,
+          "result_sha256": "05ba1a76ad11b0994d61611a4d2e899bc7869ae97533429de5f216df2ed9ebec"
+        }
+      ]
+    },
+    {
+      "model": "llama8b",
+      "method": "Dual-MTP",
+      "task": "cola",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 42,
+          "questions": 1043,
+          "score": 84.65963566634707,
+          "result_sha256": "5d39940ccdd5b477840e089ea2b4adb095f10216d1928564119f5fc8b22107bb"
+        },
+        {
+          "seed": 123,
+          "questions": 1043,
+          "score": 86.28954937679771,
+          "result_sha256": "db59e3f93cb1309647bbdea0137f9f26533f4605b01641c57b07b2f2cd377a3e"
+        }
+      ]
+    },
+    {
+      "model": "llama8b",
+      "method": "Dual-MTP",
+      "task": "mrpc",
+      "metric": "combined",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 408,
+          "score": 89.60633741551227,
+          "result_sha256": "14e5c1cf6e47c20e7f038cdc732589d2290833a7f1cd45cdd194179a5bc48697"
+        },
+        {
+          "seed": 456,
+          "questions": 408,
+          "score": 87.48170910155106,
+          "result_sha256": "80cea6e7faccabc3ccb31442d48920a0e64a96160c272cd72d6d1557c2d92d1e"
+        },
+        {
+          "seed": 42,
+          "questions": 408,
+          "score": 89.6741103848947,
+          "result_sha256": "71cd3c2c244e3149c751f2f1ae60af6dab9fdaca30671b2139afade9bf32d3dc"
+        }
+      ]
+    },
+    {
+      "model": "llama8b",
+      "method": "Dual-MTP",
+      "task": "rte",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 123,
+          "questions": 277,
+          "score": 90.61371841155234,
+          "result_sha256": "ea9abd7517b18053f08a01b161ce9223b59a44be76dcbbb3d1ddfaf6b679def6"
+        },
+        {
+          "seed": 42,
+          "questions": 277,
+          "score": 89.16967509025271,
+          "result_sha256": "e09d3bc34d8bebcfe726cc192a0f51755de5f99e4100896b8f4b4814b29a4785"
+        },
+        {
+          "seed": 456,
+          "questions": 277,
+          "score": 88.4476534296029,
+          "result_sha256": "0008e6344f6f139697c4daaf881ca203ec56944a65716d11c11031876f00665d"
+        }
+      ]
+    },
+    {
+      "model": "llama8b",
+      "method": "Dual-MTP",
+      "task": "wnli",
+      "metric": "accuracy",
+      "runs": [
+        {
+          "seed": 456,
+          "questions": 71,
+          "score": 69.01408450704226,
+          "result_sha256": "b4ca1e346bdcc4d8344f61d5c69811892cef65d9ac515925f6213184f946ed46"
+        },
+        {
+          "seed": 123,
+          "questions": 71,
+          "score": 73.23943661971832,
+          "result_sha256": "5786278010af0ff95d7d1292f50169267990f7e1498d980419ac087a3510184d"
+        },
+        {
+          "seed": 42,
+          "questions": 71,
+          "score": 74.64788732394366,
+          "result_sha256": "8f4275215d93959414094ba7fa5cc0d65ba917aa658a7a1f2389de982f9521f2"
+        }
+      ]
+    }
+  ]
+}

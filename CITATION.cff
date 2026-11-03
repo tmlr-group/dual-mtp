@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the Dual-MTP paper."
+title: "On the Information Loss of Multi-Token Prediction: Origin and Solution"
+type: software
+date-released: 2026-10-30
+keywords:
+  - multi-token prediction
+  - speculative decoding
+  - causal prefix reuse
+  - language models
+license: MIT
+authors: &authors
+  - family-names: Jiang
+    given-names: Tangyu
+  - family-names: Zhou
+    given-names: Zhanke
+  - family-names: Wang
+    given-names: Haodi
+  - family-names: Cheung
+    given-names: Yiu-ming
+  - family-names: Jia
+    given-names: Xiaohua
+  - family-names: Han
+    given-names: Bo
+preferred-citation:
+  type: conference-paper
+  title: "On the Information Loss of Multi-Token Prediction: Origin and Solution"
+  authors: *authors
+  collection-title: "Advances in Neural Information Processing Systems"
+  year: 2026

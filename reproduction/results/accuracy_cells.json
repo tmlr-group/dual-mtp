@@ -1,0 +1,929 @@
+{
+  "scoring_protocol": "final-answer",
+  "max_new_tokens": 2048,
+  "unit": "percent",
+  "cells": [
+    {
+      "table": 1,
+      "key": "llama1b/Base/math500",
+      "accuracy": 13.466666666666667,
+      "sd": 1.361371857110809,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "llama1b/MTP/math500",
+      "accuracy": 14.4,
+      "sd": 0.34641016151377524,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "llama1b/Medusa/math500",
+      "accuracy": 12.266666666666667,
+      "sd": 1.665332799572906,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "llama1b/Dual-MTP/math500",
+      "accuracy": 14.066666666666666,
+      "sd": 2.5403411844343533,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "qwen1.5b/Base/math500",
+      "accuracy": 20.155555555555555,
+      "sd": 0.8705043238133735,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "qwen1.5b/MTP/math500",
+      "accuracy": 20.8,
+      "sd": 1.6370705543744897,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "qwen1.5b/Medusa/math500",
+      "accuracy": 16.866666666666667,
+      "sd": 1.6289055630494158,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "qwen1.5b/Dual-MTP/math500",
+      "accuracy": 20.4,
+      "sd": 0.8717797887081357,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "deepseek7b/Base/math500",
+      "accuracy": 26.866666666666667,
+      "sd": 0.6110100926607784,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "deepseek7b/MTP/math500",
+      "accuracy": 39.266666666666666,
+      "sd": 0.6599663291074449,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "deepseek7b/Medusa/math500",
+      "accuracy": 35.13333333333333,
+      "sd": 1.4468356276140448,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "deepseek7b/Dual-MTP/math500",
+      "accuracy": 37.93333333333334,
+      "sd": 0.8993825042154703,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "qwen7b/Base/math500",
+      "accuracy": 26.400000000000002,
+      "sd": 0.3464101615137763,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "qwen7b/MTP/math500",
+      "accuracy": 37.53333333333333,
+      "sd": 1.369509238944942,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "qwen7b/Medusa/math500",
+      "accuracy": 34.2,
+      "sd": 0.7211102550927972,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "qwen7b/Dual-MTP/math500",
+      "accuracy": 38.666666666666664,
+      "sd": 0.8993825042154676,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "llama8b/Base/math500",
+      "accuracy": 13.333333333333334,
+      "sd": 0.7542472332656506,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "llama8b/MTP/math500",
+      "accuracy": 20.066666666666666,
+      "sd": 0.094280904158206,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "llama8b/Medusa/math500",
+      "accuracy": 17.933333333333334,
+      "sd": 0.11547005383792475,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "llama8b/Dual-MTP/math500",
+      "accuracy": 19.266666666666666,
+      "sd": 0.41096093353126517,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "llama1b/Base/gsm8k",
+      "accuracy": 30.78089461713419,
+      "sd": 2.2895631342746756,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "llama1b/MTP/gsm8k",
+      "accuracy": 31.50534917024682,
+      "sd": 1.7483174684284029,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "llama1b/Medusa/gsm8k",
+      "accuracy": 29.51731109426333,
+      "sd": 0.8981226001474275,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "llama1b/Dual-MTP/gsm8k",
+      "accuracy": 32.34773818549406,
+      "sd": 1.2625722513820354,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "qwen1.5b/Base/gsm8k",
+      "accuracy": 43.543088198129894,
+      "sd": 1.3006933770490532,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "qwen1.5b/MTP/gsm8k",
+      "accuracy": 47.63709881223149,
+      "sd": 1.5357608899912558,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "qwen1.5b/Medusa/gsm8k",
+      "accuracy": 42.98711144806671,
+      "sd": 0.5723907835686693,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "qwen1.5b/Dual-MTP/gsm8k",
+      "accuracy": 48.723780641900426,
+      "sd": 1.375856213173232,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "deepseek7b/Base/gsm8k",
+      "accuracy": 64.29112964366945,
+      "sd": 1.2035259944190706,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "deepseek7b/MTP/gsm8k",
+      "accuracy": 68.89057366691938,
+      "sd": 1.0290256796311519,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "deepseek7b/Medusa/gsm8k",
+      "accuracy": 65.07455142784937,
+      "sd": 0.19079692785622093,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "deepseek7b/Dual-MTP/gsm8k",
+      "accuracy": 69.87616881475866,
+      "sd": 0.7363559405778802,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "qwen7b/Base/gsm8k",
+      "accuracy": 53.525398028809704,
+      "sd": 0.26263090334630435,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "qwen7b/MTP/gsm8k",
+      "accuracy": 72.25170583775588,
+      "sd": 3.4315541389122135,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "qwen7b/Medusa/gsm8k",
+      "accuracy": 69.01693201920646,
+      "sd": 0.9264747424727505,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "qwen7b/Dual-MTP/gsm8k",
+      "accuracy": 71.24083901945919,
+      "sd": 1.176694134629553,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "llama8b/Base/gsm8k",
+      "accuracy": 43.997978266363404,
+      "sd": 2.180111885386881,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "llama8b/MTP/gsm8k",
+      "accuracy": 56.4569118018701,
+      "sd": 0.5751734484074317,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "llama8b/Medusa/gsm8k",
+      "accuracy": 54.30881981298964,
+      "sd": 0.03573953910470516,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "llama8b/Dual-MTP/gsm8k",
+      "accuracy": 56.10310841546626,
+      "sd": 0.8599797587654076,
+      "also_table": 2
+    },
+    {
+      "table": 1,
+      "key": "llama1b/Base/Avg",
+      "accuracy": 53.691260213966814,
+      "sd": null
+    },
+    {
+      "table": 1,
+      "key": "llama1b/MTP/Avg",
+      "accuracy": 54.5842248617078,
+      "sd": null
+    },
+    {
+      "table": 1,
+      "key": "llama1b/Medusa/Avg",
+      "accuracy": 54.713996293488336,
+      "sd": null
+    },
+    {
+      "table": 1,
+      "key": "llama1b/Dual-MTP/Avg",
+      "accuracy": 55.135734142026784,
+      "sd": null
+    },
+    {
+      "table": 1,
+      "key": "qwen1.5b/Base/Avg",
+      "accuracy": 60.46644062561424,
+      "sd": null
+    },
+    {
+      "table": 1,
+      "key": "qwen1.5b/MTP/Avg",
+      "accuracy": 61.55618313537192,
+      "sd": null
+    },
+    {
+      "table": 1,
+      "key": "qwen1.5b/Medusa/Avg",
+      "accuracy": 60.25896301912223,
+      "sd": null
+    },
+    {
+      "table": 1,
+      "key": "qwen1.5b/Dual-MTP/Avg",
+      "accuracy": 61.73729677365007,
+      "sd": null
+    },
+    {
+      "table": 1,
+      "key": "deepseek7b/Base/Avg",
+      "accuracy": 50.14296605172269,
+      "sd": null
+    },
+    {
+      "table": 1,
+      "key": "deepseek7b/MTP/Avg",
+      "accuracy": 54.82620672226434,
+      "sd": null
+    },
+    {
+      "table": 1,
+      "key": "deepseek7b/Medusa/Avg",
+      "accuracy": 52.55131412686379,
+      "sd": null
+    },
+    {
+      "table": 1,
+      "key": "deepseek7b/Dual-MTP/Avg",
+      "accuracy": 57.36825035801533,
+      "sd": null
+    },
+    {
+      "table": 1,
+      "key": "qwen7b/Base/Avg",
+      "accuracy": 67.28756633813495,
+      "sd": null
+    },
+    {
+      "table": 1,
+      "key": "qwen7b/MTP/Avg",
+      "accuracy": 73.14750652851487,
+      "sd": null
+    },
+    {
+      "table": 1,
+      "key": "qwen7b/Medusa/Avg",
+      "accuracy": 73.43615533653441,
+      "sd": null
+    },
+    {
+      "table": 1,
+      "key": "qwen7b/Dual-MTP/Avg",
+      "accuracy": 75.08458428102098,
+      "sd": null
+    },
+    {
+      "table": 1,
+      "key": "llama8b/Base/Avg",
+      "accuracy": 65.20521859994946,
+      "sd": null
+    },
+    {
+      "table": 1,
+      "key": "llama8b/MTP/Avg",
+      "accuracy": 68.72059641142279,
+      "sd": null
+    },
+    {
+      "table": 1,
+      "key": "llama8b/Medusa/Avg",
+      "accuracy": 66.34035885772049,
+      "sd": null
+    },
+    {
+      "table": 1,
+      "key": "llama8b/Dual-MTP/Avg",
+      "accuracy": 68.57829584702216,
+      "sd": null
+    },
+    {
+      "table": 4,
+      "key": "qwen7b/Mask-only/gsm8k",
+      "accuracy": 0.10108668182966894,
+      "sd": 0.035739539104702935
+    },
+    {
+      "table": 4,
+      "key": "qwen7b/MTP/gsm8k",
+      "accuracy": 72.25170583775588,
+      "sd": 3.4315541389122135
+    },
+    {
+      "table": 4,
+      "key": "qwen7b/Dual-MTP/gsm8k",
+      "accuracy": 71.24083901945919,
+      "sd": 1.176694134629553
+    },
+    {
+      "table": 4,
+      "key": "qwen7b/Mask-only/math500",
+      "accuracy": 0.06666666666666667,
+      "sd": 0.09428090415820634
+    },
+    {
+      "table": 4,
+      "key": "qwen7b/MTP/math500",
+      "accuracy": 37.53333333333333,
+      "sd": 1.369509238944942
+    },
+    {
+      "table": 4,
+      "key": "qwen7b/Dual-MTP/math500",
+      "accuracy": 38.666666666666664,
+      "sd": 0.8993825042154676
+    },
+    {
+      "table": 4,
+      "key": "qwen1.5b/Mask-only/gsm8k",
+      "accuracy": 0.22744503411675512,
+      "sd": 0.0758150113722517
+    },
+    {
+      "table": 4,
+      "key": "qwen1.5b/MTP/gsm8k",
+      "accuracy": 47.63709881223149,
+      "sd": 1.5357608899912558
+    },
+    {
+      "table": 4,
+      "key": "qwen1.5b/Dual-MTP/gsm8k",
+      "accuracy": 48.723780641900426,
+      "sd": 1.375856213173232
+    },
+    {
+      "table": 4,
+      "key": "qwen1.5b/Mask-only/math500",
+      "accuracy": 0,
+      "sd": 0
+    },
+    {
+      "table": 4,
+      "key": "qwen1.5b/MTP/math500",
+      "accuracy": 20.8,
+      "sd": 1.6370705543744897
+    },
+    {
+      "table": 4,
+      "key": "qwen1.5b/Dual-MTP/math500",
+      "accuracy": 20.4,
+      "sd": 0.8717797887081357
+    },
+    {
+      "table": 5,
+      "key": "qwen1_5b_mtp_d1",
+      "accuracy": 47.384382107657316,
+      "sd": 0.5467098219050796
+    },
+    {
+      "table": 5,
+      "key": "qwen1_5b_mtp_d2",
+      "accuracy": 48.29416224412434,
+      "sd": 0.6738585608275631
+    },
+    {
+      "table": 5,
+      "key": "qwen1_5b_mtp_d3",
+      "accuracy": 47.63709881223149,
+      "sd": 1.5357608899912558
+    },
+    {
+      "table": 5,
+      "key": "qwen1_5b_mtp_d4",
+      "accuracy": 47.915087187263076,
+      "sd": 1.8953752843062937
+    },
+    {
+      "table": 5,
+      "key": "qwen1_5b_mtp_d5",
+      "accuracy": 49.58301743745262,
+      "sd": 0.7694383294232168
+    },
+    {
+      "table": 5,
+      "key": "qwen1_5b_dualmtp_d1",
+      "accuracy": 46.626231993934795,
+      "sd": 1.0505236133852174
+    },
+    {
+      "table": 5,
+      "key": "qwen1_5b_dualmtp_d2",
+      "accuracy": 47.23275208491281,
+      "sd": 0.8023506629460448
+    },
+    {
+      "table": 5,
+      "key": "qwen1_5b_dualmtp_d3",
+      "accuracy": 48.723780641900426,
+      "sd": 1.375856213173232
+    },
+    {
+      "table": 5,
+      "key": "qwen1_5b_dualmtp_d4",
+      "accuracy": 48.11726055092242,
+      "sd": 0.9139823765491597
+    },
+    {
+      "table": 5,
+      "key": "qwen1_5b_dualmtp_d5",
+      "accuracy": 48.091988880464996,
+      "sd": 0.9044998821416844
+    },
+    {
+      "table": 5,
+      "key": "qwen7b_mtp_d1",
+      "accuracy": 70.91230730351276,
+      "sd": 0.7044407310976154
+    },
+    {
+      "table": 5,
+      "key": "qwen7b_mtp_d2",
+      "accuracy": 71.34192570128884,
+      "sd": 1.389712113709125
+    },
+    {
+      "table": 5,
+      "key": "qwen7b_mtp_d3",
+      "accuracy": 72.25170583775588,
+      "sd": 4.202778332535314
+    },
+    {
+      "table": 5,
+      "key": "qwen7b_mtp_d4",
+      "accuracy": 71.31665403083144,
+      "sd": 0.683737642581182
+    },
+    {
+      "table": 5,
+      "key": "qwen7b_mtp_d5",
+      "accuracy": 71.99898913318171,
+      "sd": 1.5763932447561975
+    },
+    {
+      "table": 5,
+      "key": "qwen7b_dualmtp_d1",
+      "accuracy": 71.97371746272428,
+      "sd": 2.3930817490341356
+    },
+    {
+      "table": 5,
+      "key": "qwen7b_dualmtp_d2",
+      "accuracy": 70.25524387161991,
+      "sd": 1.4785547107718053
+    },
+    {
+      "table": 5,
+      "key": "qwen7b_dualmtp_d3",
+      "accuracy": 71.24083901945919,
+      "sd": 1.441150106584109
+    },
+    {
+      "table": 5,
+      "key": "qwen7b_dualmtp_d4",
+      "accuracy": 70.86176396259792,
+      "sd": 1.135539142717263
+    },
+    {
+      "table": 5,
+      "key": "qwen7b_dualmtp_d5",
+      "accuracy": 70.17942886024765,
+      "sd": 0.8035437500927294
+    },
+    {
+      "table": 6,
+      "key": "qwen7b/math500/warmup",
+      "accuracy": 40.8,
+      "sd": null
+    },
+    {
+      "table": 6,
+      "key": "qwen7b/math500/lam100",
+      "accuracy": 37.4,
+      "sd": null
+    },
+    {
+      "table": 6,
+      "key": "qwen7b/gsm8k/warmup",
+      "accuracy": 69.97725549658831,
+      "sd": null
+    },
+    {
+      "table": 6,
+      "key": "qwen7b/gsm8k/lam100",
+      "accuracy": 69.90144048521607,
+      "sd": null
+    },
+    {
+      "table": 6,
+      "key": "qwen1.5b/math500/warmup",
+      "accuracy": 18.2,
+      "sd": null
+    },
+    {
+      "table": 6,
+      "key": "qwen1.5b/math500/lam100",
+      "accuracy": 17,
+      "sd": null
+    },
+    {
+      "table": 6,
+      "key": "qwen1.5b/gsm8k/warmup",
+      "accuracy": 48.44579226686884,
+      "sd": null
+    },
+    {
+      "table": 6,
+      "key": "qwen1.5b/gsm8k/lam100",
+      "accuracy": 46.171341925701284,
+      "sd": null
+    },
+    {
+      "table": 8,
+      "key": "1",
+      "accuracy": 67.73333333333333,
+      "sd": 1.5534906930308063
+    },
+    {
+      "table": 8,
+      "key": "2",
+      "accuracy": 61.53333333333333,
+      "sd": 0.6110100926607803
+    },
+    {
+      "table": 8,
+      "key": "3",
+      "accuracy": 60.13333333333333,
+      "sd": 1.2055427546683408
+    },
+    {
+      "table": 8,
+      "key": "4",
+      "accuracy": 59.199999999999996,
+      "sd": 1.7776388834631174
+    },
+    {
+      "table": 8,
+      "key": "5",
+      "accuracy": 59.06666666666666,
+      "sd": 1.1547005383792515
+    },
+    {
+      "table": 9,
+      "key": "math500/MTP/Kv1",
+      "accuracy": 47.733333333333334,
+      "sd": 2.4440403706431137
+    },
+    {
+      "table": 9,
+      "key": "math500/MTP/Kv3",
+      "accuracy": 39.13333333333333,
+      "sd": 4.006661120351125
+    },
+    {
+      "table": 9,
+      "key": "math500/MTP/Kv5",
+      "accuracy": 37.8,
+      "sd": 3.605551275463989
+    },
+    {
+      "table": 9,
+      "key": "math500/Medusa/Kv1",
+      "accuracy": 44.733333333333334,
+      "sd": 3.3545988334424335
+    },
+    {
+      "table": 9,
+      "key": "math500/Medusa/Kv3",
+      "accuracy": 35.333333333333336,
+      "sd": 1.5275252316519468
+    },
+    {
+      "table": 9,
+      "key": "math500/Medusa/Kv5",
+      "accuracy": 35.2,
+      "sd": 0.8717797887081324
+    },
+    {
+      "table": 9,
+      "key": "math500/Dual-MTP/Kv1",
+      "accuracy": 67.73333333333333,
+      "sd": 1.5534906930308063
+    },
+    {
+      "table": 9,
+      "key": "math500/Dual-MTP/Kv3",
+      "accuracy": 60.13333333333333,
+      "sd": 1.2055427546683408
+    },
+    {
+      "table": 9,
+      "key": "math500/Dual-MTP/Kv5",
+      "accuracy": 59.06666666666666,
+      "sd": 1.1547005383792515
+    },
+    {
+      "table": 9,
+      "key": "gsm8k/MTP/Kv1",
+      "accuracy": 78.51908011119535,
+      "sd": 0.6447991317752351
+    },
+    {
+      "table": 9,
+      "key": "gsm8k/MTP/Kv3",
+      "accuracy": 73.11094263330806,
+      "sd": 0.9659598106452545
+    },
+    {
+      "table": 9,
+      "key": "gsm8k/MTP/Kv5",
+      "accuracy": 72.7318675764468,
+      "sd": 1.2602939236584976
+    },
+    {
+      "table": 9,
+      "key": "gsm8k/Medusa/Kv1",
+      "accuracy": 77.5587566338135,
+      "sd": 0.47346459426826365
+    },
+    {
+      "table": 9,
+      "key": "gsm8k/Medusa/Kv3",
+      "accuracy": 69.49709375789739,
+      "sd": 2.4988302649447767
+    },
+    {
+      "table": 9,
+      "key": "gsm8k/Medusa/Kv5",
+      "accuracy": 69.39600707606772,
+      "sd": 1.4978662130641847
+    },
+    {
+      "table": 9,
+      "key": "gsm8k/Dual-MTP/Kv1",
+      "accuracy": 86.45438463482436,
+      "sd": 1.6633290545265933
+    },
+    {
+      "table": 9,
+      "key": "gsm8k/Dual-MTP/Kv3",
+      "accuracy": 82.15820065706343,
+      "sd": 1.406840097014587
+    },
+    {
+      "table": 9,
+      "key": "gsm8k/Dual-MTP/Kv5",
+      "accuracy": 82.18347232752085,
+      "sd": 0.6477637411158069
+    },
+    {
+      "table": 11,
+      "key": "qwen1.5b/math500/MTP",
+      "accuracy": 20.8,
+      "sd": null
+    },
+    {
+      "table": 11,
+      "key": "qwen1.5b/math500/Dual-MTP",
+      "accuracy": 23.799999999999997,
+      "sd": null
+    },
+    {
+      "table": 11,
+      "key": "qwen1.5b/gsm8k/MTP",
+      "accuracy": 48.74905231235785,
+      "sd": null
+    },
+    {
+      "table": 11,
+      "key": "qwen1.5b/gsm8k/Dual-MTP",
+      "accuracy": 49.27975739196361,
+      "sd": null
+    },
+    {
+      "table": 11,
+      "key": "qwen7b/math500/MTP",
+      "accuracy": 41.4,
+      "sd": null
+    },
+    {
+      "table": 11,
+      "key": "qwen7b/math500/Dual-MTP",
+      "accuracy": 41,
+      "sd": null
+    },
+    {
+      "table": 11,
+      "key": "qwen7b/gsm8k/MTP",
+      "accuracy": 72.02426080363912,
+      "sd": null
+    },
+    {
+      "table": 11,
+      "key": "qwen7b/gsm8k/Dual-MTP",
+      "accuracy": 72.93404094010614,
+      "sd": null
+    },
+    {
+      "table": 12,
+      "key": "qwen3.5-9b/gsm8k/NTP",
+      "accuracy": 43.97270659590599,
+      "sd": null
+    },
+    {
+      "table": 12,
+      "key": "qwen3.5-9b/gsm8k/MTP",
+      "accuracy": 68.23351023502654,
+      "sd": null
+    },
+    {
+      "table": 12,
+      "key": "qwen3.5-9b/gsm8k/Medusa",
+      "accuracy": 58.605003790750565,
+      "sd": null
+    },
+    {
+      "table": 12,
+      "key": "qwen3.5-9b/gsm8k/Dual-MTP",
+      "accuracy": 70.20470053070508,
+      "sd": null
+    },
+    {
+      "table": 12,
+      "key": "qwen3.5-9b/math500/NTP",
+      "accuracy": 50.4,
+      "sd": null
+    },
+    {
+      "table": 12,
+      "key": "qwen3.5-9b/math500/MTP",
+      "accuracy": 49.2,
+      "sd": null
+    },
+    {
+      "table": 12,
+      "key": "qwen3.5-9b/math500/Medusa",
+      "accuracy": 44,
+      "sd": null
+    },
+    {
+      "table": 12,
+      "key": "qwen3.5-9b/math500/Dual-MTP",
+      "accuracy": 50.4,
+      "sd": null
+    },
+    {
+      "table": 12,
+      "key": "qwen3.5-4b/gsm8k/NTP",
+      "accuracy": 67.77862016679302,
+      "sd": null
+    },
+    {
+      "table": 12,
+      "key": "qwen3.5-4b/gsm8k/MTP",
+      "accuracy": 63.60879454131918,
+      "sd": null
+    },
+    {
+      "table": 12,
+      "key": "qwen3.5-4b/gsm8k/Medusa",
+      "accuracy": 48.824867323730096,
+      "sd": null
+    },
+    {
+      "table": 12,
+      "key": "qwen3.5-4b/gsm8k/Dual-MTP",
+      "accuracy": 70.05307050796058,
+      "sd": null
+    },
+    {
+      "table": 12,
+      "key": "qwen3.5-4b/math500/NTP",
+      "accuracy": 43.2,
+      "sd": null
+    },
+    {
+      "table": 12,
+      "key": "qwen3.5-4b/math500/MTP",
+      "accuracy": 39.6,
+      "sd": null
+    },
+    {
+      "table": 12,
+      "key": "qwen3.5-4b/math500/Medusa",
+      "accuracy": 42.199999999999996,
+      "sd": null
+    },
+    {
+      "table": 12,
+      "key": "qwen3.5-4b/math500/Dual-MTP",
+      "accuracy": 43.6,
+      "sd": null
+    }
+  ]
+}

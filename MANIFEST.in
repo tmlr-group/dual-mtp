@@ -1,0 +1,8 @@
+include README.md LICENSE NOTICE CITATION.cff
+recursive-include docs *.md
+recursive-include configs *.yaml
+recursive-include scripts *.py
+recursive-include tests *.py
+recursive-include reproduction/configs *.md *.yaml
+recursive-include reproduction/results *.md *.json
+global-exclude *.py[cod] .DS_Store

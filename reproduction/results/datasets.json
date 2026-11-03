@@ -1,0 +1,165 @@
+{
+  "assets": [
+    {
+      "file": "data/glue/eval/cola_eval.jsonl",
+      "sha256": "ff567a3effc40019966e1665e93d5b9a24e4fbdb5f6b1169d768e1ebb0305065",
+      "bytes": 176750,
+      "rows": 1043,
+      "columns": [
+        "prompt",
+        "label",
+        "label_text"
+      ],
+      "ordered_json_sha256": "f9f2e11d3c0bfe7e9e50f2d1c1027907dea033018d64c5746b21a7f510400102"
+    },
+    {
+      "file": "data/glue/eval/mrpc_eval.jsonl",
+      "sha256": "cf15e2669af38f865c5c3c4e9e12fb69cab4f8a3c7a94b276faacbff95dca2bd",
+      "bytes": 153653,
+      "rows": 408,
+      "columns": [
+        "prompt",
+        "label",
+        "label_text"
+      ],
+      "ordered_json_sha256": "a865cbeae3cfe653532334c303b3927c123bda42cbe2448b3afb7f4cf7551031"
+    },
+    {
+      "file": "data/glue/eval/rte_eval.jsonl",
+      "sha256": "d6f522686baf801a3993f8602113fefcd98582d50077d4d86b7335652973ccaf",
+      "bytes": 118778,
+      "rows": 277,
+      "columns": [
+        "prompt",
+        "label",
+        "label_text"
+      ],
+      "ordered_json_sha256": "d3f822c2be8570ae73cb4d82625efdf89cabe9ef197c0cf873ef5a0be4ea26eb"
+    },
+    {
+      "file": "data/glue/eval/wnli_eval.jsonl",
+      "sha256": "eace2b2fed6a68d53ca4395bcbe4f10439f1800cd7673aaef0cef8903cae9182",
+      "bytes": 21922,
+      "rows": 71,
+      "columns": [
+        "prompt",
+        "label",
+        "label_text"
+      ],
+      "ordered_json_sha256": "ffed9d9a3e42a5846312f4d792b2779d56697a22d4424feeb12d504413cc4055"
+    },
+    {
+      "file": "data/glue/train/cola_train.parquet",
+      "sha256": "c2ca811e4721490fad25a0ca806e40dc34b0e329406b2ad8fcccda8ae322ba43",
+      "bytes": 246865,
+      "rows": 8551,
+      "columns": [
+        "problem",
+        "solution"
+      ]
+    },
+    {
+      "file": "data/glue/train/mrpc_train.parquet",
+      "sha256": "81356c1dab32a1e831ecc508e3a3548e2f63591cfb27da2f9d5f21cac8b24f4a",
+      "bytes": 499848,
+      "rows": 3668,
+      "columns": [
+        "problem",
+        "solution"
+      ]
+    },
+    {
+      "file": "data/glue/train/rte_train.parquet",
+      "sha256": "2b063e19bb3b19afc4dceadf975d15a4e2e3f267f0109e9b0f26c0e4b3bc8132",
+      "bytes": 543078,
+      "rows": 2490,
+      "columns": [
+        "problem",
+        "solution"
+      ]
+    },
+    {
+      "file": "data/glue/train/wnli_train.parquet",
+      "sha256": "9b82c2236411d9bf760db087dcc62ef6eb23f573e0ec21fd4c3e31181ac23059",
+      "bytes": 50794,
+      "rows": 635,
+      "columns": [
+        "problem",
+        "solution"
+      ]
+    },
+    {
+      "file": "data/gsm8k/main/test-00000-of-00001.parquet",
+      "sha256": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59",
+      "bytes": 419088,
+      "rows": 1319,
+      "columns": [
+        "question",
+        "answer"
+      ]
+    },
+    {
+      "file": "data/gsm8k/main/train-00000-of-00001.parquet",
+      "sha256": "ea82612ea9582142387730c793eb67d3b12849002bc0b7fa6f8efafa7351419d",
+      "bytes": 2306545,
+      "rows": 7473,
+      "columns": [
+        "question",
+        "answer"
+      ]
+    },
+    {
+      "file": "data/gsm8k_test.jsonl",
+      "sha256": "fb581f0270b25988e071316835842a1c8449f4e27af6fc0f539ef270b987f9ff",
+      "bytes": 748022,
+      "rows": 1319,
+      "columns": [
+        "question",
+        "answer"
+      ],
+      "ordered_json_sha256": "b6c9d9547ec974d3c064a2f101ebf67e74257536d8c5e22a9758f2893a9e03a4"
+    },
+    {
+      "file": "data/math_500.jsonl",
+      "sha256": "35dc41080a3680858b27fa7e0533d2d547825316fc5dafe5d316f4ccc5a06132",
+      "bytes": 446564,
+      "rows": 500,
+      "columns": [
+        "problem",
+        "solution",
+        "answer",
+        "subject",
+        "level",
+        "unique_id"
+      ],
+      "ordered_json_sha256": "06dd3b4208ad8399004c9367f194de82418e4f545319fa23c02c002665228798"
+    },
+    {
+      "file": "data/math_500/test.jsonl",
+      "sha256": "35dc41080a3680858b27fa7e0533d2d547825316fc5dafe5d316f4ccc5a06132",
+      "bytes": 446564,
+      "rows": 500,
+      "columns": [
+        "problem",
+        "solution",
+        "answer",
+        "subject",
+        "level",
+        "unique_id"
+      ],
+      "ordered_json_sha256": "06dd3b4208ad8399004c9367f194de82418e4f545319fa23c02c002665228798"
+    },
+    {
+      "file": "data/math_train_7500.parquet",
+      "sha256": "87918e67006e7ac9c9efce20bba9679536f02b7a5485b288058c21af51ed2434",
+      "bytes": 2916702,
+      "rows": 7500,
+      "columns": [
+        "problem",
+        "solution",
+        "level",
+        "type"
+      ]
+    }
+  ]
+}

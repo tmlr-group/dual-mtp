@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dualmtp"
+version = "0.2.0"
+description = "Dual-view training and speculative decoding for multi-token prediction"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE"]
+authors = [
+  {name = "Tangyu Jiang"}, {name = "Zhanke Zhou"}, {name = "Haodi Wang"},
+  {name = "Yiu-ming Cheung"}, {name = "Xiaohua Jia"}, {name = "Bo Han"}
+]
+dependencies = [
+  "torch>=2.9,<2.10", "transformers==4.57.6", "tokenizers==0.22.2",
+  "peft==0.18.1", "accelerate==1.12.0", "datasets==4.5.0",
+  "safetensors==0.7.0", "sentencepiece==0.2.1", "protobuf>=5",
+  "pyarrow==23.0.0", "pandas==2.2.3", "numpy==2.2.6", "pyyaml>=6.0",
+  "scikit-learn>=1.4",
+  "math-verify[antlr4_13_2]==0.9.0", "latex2sympy2-extended==1.11.0",
+  "sympy==1.14.0",
+  "tqdm>=4.65"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9", "build>=1.2", "ruff>=0.8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff.lint]
+select = ["E9", "F63", "F7", "F82", "F401", "F841"]

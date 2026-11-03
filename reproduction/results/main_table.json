@@ -1,0 +1,1719 @@
+{
+  "scoring_protocol": "final-answer",
+  "max_new_tokens": {
+    "math500": 2048,
+    "gsm8k": 2048,
+    "cola": 16,
+    "mrpc": 16,
+    "rte": 16,
+    "wnli": 16
+  },
+  "unit": "percent",
+  "sources": [
+    {
+      "file": "glue_scores.json",
+      "sha256": "4c23e83f39e34636b09b3e99fa98c1ee9583987f1a2c9f59b3e539c2ec8ddd67"
+    }
+  ],
+  "rows": [
+    {
+      "model": "llama1b",
+      "method": "Base",
+      "tasks": {
+        "math500": {
+          "mean": 13.466666666666667,
+          "sd": 1.361371857110809,
+          "sample_sd": 1.361371857110809,
+          "population_sd": 1.1115554667022043,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 500,
+          "evaluation_records": 3
+        },
+        "gsm8k": {
+          "mean": 30.78089461713419,
+          "sd": 2.2895631342746756,
+          "sample_sd": 2.2895631342746756,
+          "population_sd": 1.8694204709534408,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 1319,
+          "evaluation_records": 3
+        },
+        "cola": {
+          "mean": 78.87503994886545,
+          "sd": 1.650463577331461,
+          "sample_sd": 1.650463577331461,
+          "population_sd": 1.3475978678368814,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 1043,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "mrpc": {
+          "mean": 77.20588235294117,
+          "sd": 3.1862745098039156,
+          "sample_sd": 3.1862745098039156,
+          "population_sd": 2.6015822431520634,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 408,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "rte": {
+          "mean": 66.4259927797834,
+          "sd": 4.720829180729971,
+          "sample_sd": 4.720829180729971,
+          "population_sd": 3.8545408852098593,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 277,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "wnli": {
+          "mean": 55.39906103286385,
+          "sd": 5.863847885820092,
+          "sample_sd": 5.863847885820092,
+          "population_sd": 4.78781174985238,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 71,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        }
+      },
+      "average": 53.692256233042464
+    },
+    {
+      "model": "llama1b",
+      "method": "MTP",
+      "tasks": {
+        "math500": {
+          "mean": 14.4,
+          "sd": 0.34641016151377524,
+          "sample_sd": 0.34641016151377524,
+          "population_sd": 0.28284271247461884,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 500,
+          "evaluation_records": 3
+        },
+        "gsm8k": {
+          "mean": 31.50534917024682,
+          "sd": 1.7483174684284029,
+          "sample_sd": 1.7483174684284029,
+          "population_sd": 1.648329516790162,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 1319,
+          "evaluation_records": 9
+        },
+        "cola": {
+          "mean": 79.514221796101,
+          "sd": 1.6944347896211587,
+          "sample_sd": 1.6944347896211587,
+          "population_sd": 1.3835002123306668,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 1043,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "mrpc": {
+          "mean": 79.98366013071895,
+          "sd": 2.0555139910799185,
+          "sample_sd": 2.0555139910799185,
+          "population_sd": 1.6783201457658579,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 408,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "rte": {
+          "mean": 68.59205776173286,
+          "sd": 4.377023701437601,
+          "sample_sd": 4.377023701437601,
+          "population_sd": 3.573824886863421,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 277,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "wnli": {
+          "mean": 53.52112676056338,
+          "sd": 8.79577182873014,
+          "sample_sd": 8.79577182873014,
+          "population_sd": 7.181717624778573,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 71,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        }
+      },
+      "average": 54.58606926989384
+    },
+    {
+      "model": "llama1b",
+      "method": "Medusa",
+      "tasks": {
+        "math500": {
+          "mean": 12.266666666666667,
+          "sd": 1.665332799572906,
+          "sample_sd": 1.665332799572906,
+          "population_sd": 1.3597385369580757,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 500,
+          "evaluation_records": 3
+        },
+        "gsm8k": {
+          "mean": 29.51731109426333,
+          "sd": 0.8981226001474275,
+          "sample_sd": 0.8981226001474275,
+          "population_sd": 0.7333140322742938,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 1319,
+          "evaluation_records": 3
+        },
+        "cola": {
+          "mean": 79.38638542665389,
+          "sd": 0.6287093503645225,
+          "sample_sd": 0.6287093503645225,
+          "population_sd": 0.5133390349699244,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 1043,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "mrpc": {
+          "mean": 77.94117647058823,
+          "sd": 0.6484684585942581,
+          "sample_sd": 0.6484684585942581,
+          "population_sd": 0.5294722792816844,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 408,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "rte": {
+          "mean": 72.44283995186522,
+          "sd": 0.9085239994308943,
+          "sample_sd": 0.9085239994308943,
+          "population_sd": 0.7418067392261085,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 277,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "wnli": {
+          "mean": 56.8075117370892,
+          "sd": 6.947722341290497,
+          "sample_sd": 6.947722341290497,
+          "population_sd": 5.672791536898867,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 71,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        }
+      },
+      "average": 54.72698189118776
+    },
+    {
+      "model": "llama1b",
+      "method": "Dual-MTP",
+      "tasks": {
+        "math500": {
+          "mean": 14.066666666666666,
+          "sd": 2.5403411844343533,
+          "sample_sd": 2.5403411844343533,
+          "population_sd": 2.0741798914805396,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 500,
+          "evaluation_records": 3
+        },
+        "gsm8k": {
+          "mean": 32.34773818549406,
+          "sd": 1.2625722513820354,
+          "sample_sd": 1.2625722513820354,
+          "population_sd": 1.0308859264276533,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 1319,
+          "evaluation_records": 3
+        },
+        "cola": {
+          "mean": 79.22658996484499,
+          "sd": 1.2731597498908342,
+          "sample_sd": 1.2731597498908342,
+          "population_sd": 1.039530582760665,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 1043,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "mrpc": {
+          "mean": 80.55555555555556,
+          "sd": 2.8722869005305482,
+          "sample_sd": 2.8722869005305482,
+          "population_sd": 2.345212433726688,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 408,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "rte": {
+          "mean": 71.60048134777377,
+          "sd": 1.5030079418528033,
+          "sample_sd": 1.5030079418528033,
+          "population_sd": 1.2272008456300323,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 277,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "wnli": {
+          "mean": 53.051643192488264,
+          "sd": 9.055071137082589,
+          "sample_sd": 9.055071137082589,
+          "population_sd": 7.39343462348527,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 71,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        }
+      },
+      "average": 55.14144581880388
+    },
+    {
+      "model": "qwen1.5b",
+      "method": "Base",
+      "tasks": {
+        "math500": {
+          "mean": 20.155555555555555,
+          "sd": 0.8705043238133735,
+          "sample_sd": 0.8705043238133735,
+          "population_sd": 0.8207193472275288,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 500,
+          "evaluation_records": 9
+        },
+        "gsm8k": {
+          "mean": 43.543088198129894,
+          "sd": 1.3006933770490532,
+          "sample_sd": 1.3006933770490532,
+          "population_sd": 1.0620116951958896,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 1319,
+          "evaluation_records": 3
+        },
+        "cola": {
+          "mean": 81.65548098434004,
+          "sd": 0.577920783637742,
+          "sample_sd": 0.577920783637742,
+          "population_sd": 0.4718703438872885,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 1043,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "mrpc": {
+          "mean": 82.3529411764706,
+          "sd": 1.8504496164879267,
+          "sample_sd": 1.8504496164879267,
+          "population_sd": 1.5108857850414141,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 408,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "rte": {
+          "mean": 79.06137184115524,
+          "sd": 1.301643059734297,
+          "sample_sd": 1.301643059734297,
+          "population_sd": 1.0627871078613573,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 277,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "wnli": {
+          "mean": 55.86854460093897,
+          "sd": 4.946316315893305,
+          "sample_sd": 4.946316315893305,
+          "population_sd": 4.03865036011391,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 71,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        }
+      },
+      "average": 60.43949705943171
+    },
+    {
+      "model": "qwen1.5b",
+      "method": "MTP",
+      "tasks": {
+        "math500": {
+          "mean": 20.8,
+          "sd": 1.6370705543744897,
+          "sample_sd": 1.6370705543744897,
+          "population_sd": 1.3366625103842278,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 500,
+          "evaluation_records": 3
+        },
+        "gsm8k": {
+          "mean": 47.63709881223149,
+          "sd": 1.5357608899912558,
+          "sample_sd": 1.5357608899912558,
+          "population_sd": 1.253943515800382,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 1319,
+          "evaluation_records": 3
+        },
+        "cola": {
+          "mean": 82.42249920102269,
+          "sd": 0.2929099197798553,
+          "sample_sd": 0.2929099197798553,
+          "population_sd": 0.23915994802006638,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 1043,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "mrpc": {
+          "mean": 83.33333333333333,
+          "sd": 0.9803921568627487,
+          "sample_sd": 0.9803921568627487,
+          "population_sd": 0.8004868440467932,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 408,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "rte": {
+          "mean": 79.78339350180505,
+          "sd": 1.301643059734297,
+          "sample_sd": 1.301643059734297,
+          "population_sd": 1.0627871078613573,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 277,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "wnli": {
+          "mean": 55.39906103286385,
+          "sd": 5.332308305915747,
+          "sample_sd": 5.332308305915747,
+          "population_sd": 4.353811500232722,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 71,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        }
+      },
+      "average": 61.56256431354274
+    },
+    {
+      "model": "qwen1.5b",
+      "method": "Medusa",
+      "tasks": {
+        "math500": {
+          "mean": 16.866666666666667,
+          "sd": 1.6289055630494158,
+          "sample_sd": 1.6289055630494158,
+          "population_sd": 1.3299958228840005,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 500,
+          "evaluation_records": 3
+        },
+        "gsm8k": {
+          "mean": 42.98711144806671,
+          "sd": 0.5723907835686693,
+          "sample_sd": 0.5723907835686693,
+          "population_sd": 0.4673551177383606,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 1319,
+          "evaluation_records": 3
+        },
+        "cola": {
+          "mean": 82.03899009268137,
+          "sd": 0.4920039731013333,
+          "sample_sd": 0.4920039731013333,
+          "population_sd": 0.4017195618400955,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 1043,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "mrpc": {
+          "mean": 83.57843137254902,
+          "sd": 0.9803921568627487,
+          "sample_sd": 0.9803921568627487,
+          "population_sd": 0.8004868440467932,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 408,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "rte": {
+          "mean": 78.82069795427196,
+          "sd": 2.1153304249394647,
+          "sample_sd": 2.1153304249394647,
+          "population_sd": 1.7271600594954666,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 277,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "wnli": {
+          "mean": 57.27699530516432,
+          "sd": 2.151443988242175,
+          "sample_sd": 2.151443988242175,
+          "population_sd": 1.7566466604572468,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 71,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        }
+      },
+      "average": 60.26148213990001
+    },
+    {
+      "model": "qwen1.5b",
+      "method": "Dual-MTP",
+      "tasks": {
+        "math500": {
+          "mean": 20.4,
+          "sd": 0.8717797887081357,
+          "sample_sd": 0.8717797887081357,
+          "population_sd": 0.7118052168020882,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 500,
+          "evaluation_records": 3
+        },
+        "gsm8k": {
+          "mean": 48.723780641900426,
+          "sd": 1.375856213173232,
+          "sample_sd": 1.375856213173232,
+          "population_sd": 1.1233818939041125,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 1319,
+          "evaluation_records": 3
+        },
+        "cola": {
+          "mean": 82.71013103227868,
+          "sd": 0.33670993137911837,
+          "sample_sd": 0.33670993137911837,
+          "population_sd": 0.2749225077354594,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 1043,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "mrpc": {
+          "mean": 83.41503267973856,
+          "sd": 0.7878799641334094,
+          "sample_sd": 0.7878799641334094,
+          "population_sd": 0.6433012968963883,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 408,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "rte": {
+          "mean": 79.78339350180505,
+          "sd": 1.301643059734297,
+          "sample_sd": 1.301643059734297,
+          "population_sd": 1.0627871078613573,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 277,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "wnli": {
+          "mean": 55.39906103286385,
+          "sd": 6.6560783468346605,
+          "sample_sd": 6.6560783468346605,
+          "population_sd": 5.434665212577571,
+          "sd_convention": "sample_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 71,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        }
+      },
+      "average": 61.73856648143109
+    },
+    {
+      "model": "deepseek7b",
+      "method": "Base",
+      "tasks": {
+        "math500": {
+          "mean": 26.866666666666667,
+          "sd": 0.6110100926607784,
+          "sample_sd": 0.6110100926607784,
+          "population_sd": 0.49888765156985865,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 500,
+          "evaluation_records": 3
+        },
+        "gsm8k": {
+          "mean": 64.29112964366945,
+          "sd": 1.2035259944190706,
+          "sample_sd": 1.2035259944190706,
+          "population_sd": 0.9826748595008127,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 1319,
+          "evaluation_records": 3
+        },
+        "cola": {
+          "mean": 60.562480025567275,
+          "sd": 0.5663165594972656,
+          "sample_sd": 0.6935933018284056,
+          "population_sd": 0.5663165594972656,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 1043,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "mrpc": {
+          "mean": 38.48039215686275,
+          "sd": 0.2001217110116983,
+          "sample_sd": 0.24509803921568718,
+          "population_sd": 0.2001217110116983,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 408,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "rte": {
+          "mean": 53.79061371841155,
+          "sd": 2.0633487604671807,
+          "sample_sd": 2.527075812274372,
+          "population_sd": 2.0633487604671807,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 277,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "wnli": {
+          "mean": 56.80751173708921,
+          "sd": 1.3279000585662863,
+          "sample_sd": 1.62633878644965,
+          "population_sd": 1.3279000585662863,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 71,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        }
+      },
+      "average": 50.13313232471115
+    },
+    {
+      "model": "deepseek7b",
+      "method": "MTP",
+      "tasks": {
+        "math500": {
+          "mean": 39.266666666666666,
+          "sd": 0.6599663291074449,
+          "sample_sd": 0.8082903768654767,
+          "population_sd": 0.6599663291074449,
+          "sd_convention": "population_sd",
+          "questions_per_evaluation": 500,
+          "evaluation_records": 3
+        },
+        "gsm8k": {
+          "mean": 68.89057366691938,
+          "sd": 1.0290256796311519,
+          "sample_sd": 1.2602939236584976,
+          "population_sd": 1.0290256796311519,
+          "sd_convention": "population_sd",
+          "questions_per_evaluation": 1319,
+          "evaluation_records": 3
+        },
+        "cola": {
+          "mean": 54.84180249280921,
+          "sd": 1.1531875073613729,
+          "sample_sd": 1.4123604853936915,
+          "population_sd": 1.1531875073613729,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 1043,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "mrpc": {
+          "mean": 52.69607843137255,
+          "sd": 0.5294722792816855,
+          "sample_sd": 0.6484684585942594,
+          "population_sd": 0.5294722792816855,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 408,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "rte": {
+          "mean": 57.761732851985556,
+          "sd": 2.3581128691053417,
+          "sample_sd": 2.888086642599273,
+          "population_sd": 2.3581128691053417,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 277,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "wnli": {
+          "mean": 55.86854460093897,
+          "sd": 1.3279000585662863,
+          "sample_sd": 1.62633878644965,
+          "population_sd": 1.3279000585662863,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 71,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        }
+      },
+      "average": 54.88756645178205
+    },
+    {
+      "model": "deepseek7b",
+      "method": "Medusa",
+      "tasks": {
+        "math500": {
+          "mean": 35.13333333333333,
+          "sd": 1.4468356276140448,
+          "sample_sd": 1.4468356276140448,
+          "population_sd": 1.1813363431112882,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 500,
+          "evaluation_records": 3
+        },
+        "gsm8k": {
+          "mean": 65.07455142784937,
+          "sd": 0.19079692785622093,
+          "sample_sd": 0.19079692785622093,
+          "population_sd": 0.1557850392461184,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 1319,
+          "evaluation_records": 3
+        },
+        "cola": {
+          "mean": 59.98721636305529,
+          "sd": 0.9469819360836734,
+          "sample_sd": 1.1598112695189566,
+          "population_sd": 0.9469819360836734,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 1043,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "mrpc": {
+          "mean": 53.02287581699346,
+          "sd": 1.5544360776503643,
+          "sample_sd": 1.9037876140083416,
+          "population_sd": 1.5544360776503643,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 408,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "rte": {
+          "mean": 46.690734055354994,
+          "sd": 2.4720383374457477,
+          "sample_sd": 3.02761627567007,
+          "population_sd": 2.4720383374457477,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 277,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "wnli": {
+          "mean": 54.929577464788736,
+          "sd": 1.1499951844052507,
+          "sample_sd": 1.4084507042253556,
+          "population_sd": 1.1499951844052507,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 71,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        }
+      },
+      "average": 52.47304807689587
+    },
+    {
+      "model": "deepseek7b",
+      "method": "Dual-MTP",
+      "tasks": {
+        "math500": {
+          "mean": 37.93333333333334,
+          "sd": 0.8993825042154703,
+          "sample_sd": 1.1015141094572214,
+          "population_sd": 0.8993825042154703,
+          "sd_convention": "population_sd",
+          "questions_per_evaluation": 500,
+          "evaluation_records": 3
+        },
+        "gsm8k": {
+          "mean": 69.87616881475866,
+          "sd": 0.7363559405778802,
+          "sample_sd": 0.7363559405778802,
+          "population_sd": 0.601232107827659,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 1319,
+          "evaluation_records": 3
+        },
+        "cola": {
+          "mean": 70.341962288271,
+          "sd": 0.4586992679580479,
+          "sample_sd": 0.5617895759426954,
+          "population_sd": 0.4586992679580479,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 1043,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "mrpc": {
+          "mean": 50.24509803921569,
+          "sd": 1.0589445585633765,
+          "sample_sd": 1.2969369171885254,
+          "population_sd": 1.0589445585633765,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 408,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "rte": {
+          "mean": 59.32611311672684,
+          "sd": 3.124128757099202,
+          "sample_sd": 3.8262606728242265,
+          "population_sd": 3.124128757099202,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 277,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "wnli": {
+          "mean": 56.33802816901409,
+          "sd": 1.1499951844052478,
+          "sample_sd": 1.408450704225352,
+          "population_sd": 1.1499951844052478,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 71,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        }
+      },
+      "average": 57.3434506268866
+    },
+    {
+      "model": "qwen7b",
+      "method": "Base",
+      "tasks": {
+        "math500": {
+          "mean": 26.400000000000002,
+          "sd": 0.3464101615137763,
+          "sample_sd": 0.3464101615137763,
+          "population_sd": 0.2828427124746197,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 500,
+          "evaluation_records": 3
+        },
+        "gsm8k": {
+          "mean": 53.525398028809704,
+          "sd": 0.26263090334630435,
+          "sample_sd": 0.26263090334630435,
+          "population_sd": 0.21443723462821757,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 1319,
+          "evaluation_records": 3
+        },
+        "cola": {
+          "mean": 77.46883988494727,
+          "sd": 5.491572790973697,
+          "sample_sd": 6.72577561161863,
+          "population_sd": 5.491572790973697,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 1043,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "mrpc": {
+          "mean": 83.00653594771241,
+          "sd": 0.9243225897863401,
+          "sample_sd": 1.1320593513522117,
+          "population_sd": 0.9243225897863401,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 408,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "rte": {
+          "mean": 88.56799037304452,
+          "sd": 1.1912749622878025,
+          "sample_sd": 1.4590079004791947,
+          "population_sd": 1.1912749622878025,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 277,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "wnli": {
+          "mean": 74.64788732394366,
+          "sd": 1.9918500878494263,
+          "sample_sd": 2.439508179674471,
+          "population_sd": 1.9918500878494263,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 71,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        }
+      },
+      "average": 67.26944192640958
+    },
+    {
+      "model": "qwen7b",
+      "method": "MTP",
+      "tasks": {
+        "math500": {
+          "mean": 37.53333333333333,
+          "sd": 1.369509238944942,
+          "sample_sd": 1.6772994167212159,
+          "population_sd": 1.369509238944942,
+          "sd_convention": "population_sd",
+          "questions_per_evaluation": 500,
+          "evaluation_records": 3
+        },
+        "gsm8k": {
+          "mean": 72.25170583775588,
+          "sd": 3.4315541389122135,
+          "sample_sd": 4.202778332535314,
+          "population_sd": 3.4315541389122135,
+          "sd_convention": "population_sd",
+          "questions_per_evaluation": 1319,
+          "evaluation_records": 3
+        },
+        "cola": {
+          "mean": 77.34100351550016,
+          "sd": 5.24284989566248,
+          "sample_sd": 6.4211535211885495,
+          "population_sd": 5.24284989566248,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 1043,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "mrpc": {
+          "mean": 84.640522875817,
+          "sd": 1.1726062168633473,
+          "sample_sd": 1.4361434502652781,
+          "population_sd": 1.1726062168633473,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 408,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "rte": {
+          "mean": 89.29001203369434,
+          "sd": 0.3403642749393712,
+          "sample_sd": 0.41685940013691164,
+          "population_sd": 0.3403642749393712,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 277,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "wnli": {
+          "mean": 77.93427230046949,
+          "sd": 3.5132933209144976,
+          "sample_sd": 4.302887976484355,
+          "population_sd": 3.5132933209144976,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 71,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        }
+      },
+      "average": 73.16514164942836
+    },
+    {
+      "model": "qwen7b",
+      "method": "Medusa",
+      "tasks": {
+        "math500": {
+          "mean": 34.2,
+          "sd": 0.7211102550927972,
+          "sample_sd": 0.7211102550927972,
+          "population_sd": 0.5887840577551894,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 500,
+          "evaluation_records": 3
+        },
+        "gsm8k": {
+          "mean": 69.01693201920646,
+          "sd": 0.9264747424727505,
+          "sample_sd": 0.9264747424727505,
+          "population_sd": 0.7564634595448962,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 1319,
+          "evaluation_records": 3
+        },
+        "cola": {
+          "mean": 86.03387663790349,
+          "sd": 0.2963764300254321,
+          "sample_sd": 0.3629855126749962,
+          "population_sd": 0.2963764300254321,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 1043,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "mrpc": {
+          "mean": 86.11111111111111,
+          "sd": 0.4165865615680456,
+          "sample_sd": 0.5102122547711202,
+          "population_sd": 0.4165865615680456,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 408,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "rte": {
+          "mean": 89.65102286401925,
+          "sd": 0.9475340401939606,
+          "sample_sd": 1.160487456196505,
+          "population_sd": 0.9475340401939606,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 277,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "wnli": {
+          "mean": 75.5868544600939,
+          "sd": 2.6558001171325727,
+          "sample_sd": 3.2526775728993,
+          "population_sd": 2.6558001171325727,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 71,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        }
+      },
+      "average": 73.43329951538904
+    },
+    {
+      "model": "qwen7b",
+      "method": "Dual-MTP",
+      "tasks": {
+        "math500": {
+          "mean": 38.666666666666664,
+          "sd": 0.8993825042154676,
+          "sample_sd": 1.1015141094572183,
+          "population_sd": 0.8993825042154676,
+          "sd_convention": "population_sd",
+          "questions_per_evaluation": 500,
+          "evaluation_records": 3
+        },
+        "gsm8k": {
+          "mean": 71.24083901945919,
+          "sd": 1.176694134629553,
+          "sample_sd": 1.441150106584109,
+          "population_sd": 1.176694134629553,
+          "sd_convention": "population_sd",
+          "questions_per_evaluation": 1319,
+          "evaluation_records": 3
+        },
+        "cola": {
+          "mean": 85.3307766059444,
+          "sd": 0.23485040678649902,
+          "sample_sd": 0.2876318312559931,
+          "population_sd": 0.23485040678649902,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 1043,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "mrpc": {
+          "mean": 85.2124183006536,
+          "sd": 1.0072571900276173,
+          "sample_sd": 1.2336330776586275,
+          "population_sd": 1.0072571900276173,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 408,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "rte": {
+          "mean": 89.77135980746088,
+          "sd": 0.6136004228150138,
+          "sample_sd": 0.7515039709263988,
+          "population_sd": 0.6136004228150138,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 277,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "wnli": {
+          "mean": 80.28169014084507,
+          "sd": 1.991850087849433,
+          "sample_sd": 2.439508179674479,
+          "population_sd": 1.991850087849433,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 71,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        }
+      },
+      "average": 75.08395842350497
+    },
+    {
+      "model": "llama8b",
+      "method": "Base",
+      "tasks": {
+        "math500": {
+          "mean": 13.333333333333334,
+          "sd": 0.7542472332656506,
+          "sample_sd": 0.923760430703401,
+          "population_sd": 0.7542472332656506,
+          "sd_convention": "population_sd",
+          "questions_per_evaluation": 500,
+          "evaluation_records": 3
+        },
+        "gsm8k": {
+          "mean": 43.997978266363404,
+          "sd": 2.180111885386881,
+          "sample_sd": 2.6700808506874303,
+          "population_sd": 2.180111885386881,
+          "sd_convention": "population_sd",
+          "questions_per_evaluation": 1319,
+          "evaluation_records": 3
+        },
+        "cola": {
+          "mean": 85.29881751358262,
+          "sd": 0.6080632019955412,
+          "sample_sd": 0.7447222881259868,
+          "population_sd": 0.6080632019955412,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 1043,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "mrpc": {
+          "mean": 88.67467481367652,
+          "sd": 0.5937786133885012,
+          "sample_sd": 0.8397297681011091,
+          "population_sd": 0.5937786133885012,
+          "sd_convention": "population_sd",
+          "metric": "combined",
+          "questions_per_evaluation": 408,
+          "evaluation_records": 2,
+          "decoding_seeds": [
+            42,
+            456
+          ]
+        },
+        "rte": {
+          "mean": 88.08664259927798,
+          "sd": 1.350778839990594,
+          "sample_sd": 1.65435945666276,
+          "population_sd": 1.350778839990594,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 277,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "wnli": {
+          "mean": 71.83098591549296,
+          "sd": 1.991850087849433,
+          "sample_sd": 2.439508179674479,
+          "population_sd": 1.991850087849433,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 71,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        }
+      },
+      "average": 65.2037387402878
+    },
+    {
+      "model": "llama8b",
+      "method": "MTP",
+      "tasks": {
+        "math500": {
+          "mean": 20.066666666666666,
+          "sd": 0.094280904158206,
+          "sample_sd": 0.11547005383792475,
+          "population_sd": 0.094280904158206,
+          "sd_convention": "population_sd",
+          "questions_per_evaluation": 500,
+          "evaluation_records": 3
+        },
+        "gsm8k": {
+          "mean": 56.4569118018701,
+          "sd": 0.5751734484074317,
+          "sample_sd": 0.7044407310976166,
+          "population_sd": 0.5751734484074317,
+          "sd_convention": "population_sd",
+          "questions_per_evaluation": 1319,
+          "evaluation_records": 3
+        },
+        "cola": {
+          "mean": 85.13902205177372,
+          "sd": 0.9619633712555092,
+          "sample_sd": 1.178159705411748,
+          "population_sd": 0.9619633712555092,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 1043,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "mrpc": {
+          "mean": 88.14168191941587,
+          "sd": 0.5406819336039426,
+          "sample_sd": 0.6621974252355164,
+          "population_sd": 0.5406819336039426,
+          "sd_convention": "population_sd",
+          "metric": "combined",
+          "questions_per_evaluation": 408,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "rte": {
+          "mean": 88.92900120336944,
+          "sd": 1.3614570997574915,
+          "sample_sd": 1.6674376005476548,
+          "population_sd": 1.3614570997574915,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 277,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "wnli": {
+          "mean": 73.70892018779344,
+          "sd": 0.6639500292831398,
+          "sample_sd": 0.8131693932248208,
+          "population_sd": 0.6639500292831398,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 71,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        }
+      },
+      "average": 68.7403673051482
+    },
+    {
+      "model": "llama8b",
+      "method": "Medusa",
+      "tasks": {
+        "math500": {
+          "mean": 17.933333333333334,
+          "sd": 0.11547005383792475,
+          "sample_sd": 0.11547005383792475,
+          "population_sd": 0.094280904158206,
+          "sd_convention": "sample_sd",
+          "questions_per_evaluation": 500,
+          "evaluation_records": 3
+        },
+        "gsm8k": {
+          "mean": 54.30881981298964,
+          "sd": 0.03573953910470516,
+          "sample_sd": 0.04377181722438679,
+          "population_sd": 0.03573953910470516,
+          "sd_convention": "population_sd",
+          "questions_per_evaluation": 1319,
+          "evaluation_records": 3
+        },
+        "cola": {
+          "mean": 84.69159475870885,
+          "sd": 0.1970090764771153,
+          "sample_sd": 0.24128585603294028,
+          "population_sd": 0.1970090764771153,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 1043,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "mrpc": {
+          "mean": 86.60130718954248,
+          "sd": 0.8087822660630459,
+          "sample_sd": 0.9905519324331831,
+          "population_sd": 0.8087822660630459,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 408,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "rte": {
+          "mean": 89.65102286401925,
+          "sd": 0.7418067392261093,
+          "sample_sd": 0.9085239994308952,
+          "population_sd": 0.7418067392261093,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 277,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "wnli": {
+          "mean": 64.7887323943662,
+          "sd": 3.4499855532157464,
+          "sample_sd": 4.22535211267606,
+          "population_sd": 3.4499855532157464,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 71,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        }
+      },
+      "average": 66.32913505882662
+    },
+    {
+      "model": "llama8b",
+      "method": "Dual-MTP",
+      "tasks": {
+        "math500": {
+          "mean": 19.266666666666666,
+          "sd": 0.41096093353126517,
+          "sample_sd": 0.5033222956847168,
+          "population_sd": 0.41096093353126517,
+          "sd_convention": "population_sd",
+          "questions_per_evaluation": 500,
+          "evaluation_records": 3
+        },
+        "gsm8k": {
+          "mean": 56.10310841546626,
+          "sd": 0.8599797587654076,
+          "sample_sd": 1.0532557990485087,
+          "population_sd": 0.8599797587654076,
+          "sd_convention": "population_sd",
+          "questions_per_evaluation": 1319,
+          "evaluation_records": 3
+        },
+        "cola": {
+          "mean": 85.47459252157239,
+          "sd": 0.8149568552253186,
+          "sample_sd": 1.1525230374085724,
+          "population_sd": 0.8149568552253186,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 1043,
+          "evaluation_records": 2,
+          "decoding_seeds": [
+            42,
+            123
+          ]
+        },
+        "mrpc": {
+          "mean": 88.92071896731935,
+          "sd": 1.017909733777532,
+          "sample_sd": 1.2466797259836102,
+          "population_sd": 1.017909733777532,
+          "sd_convention": "population_sd",
+          "metric": "combined",
+          "questions_per_evaluation": 408,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "rte": {
+          "mean": 89.41034897713598,
+          "sd": 0.9005192266603901,
+          "sample_sd": 1.1029063044418328,
+          "population_sd": 0.9005192266603901,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 277,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        },
+        "wnli": {
+          "mean": 72.30046948356808,
+          "sd": 2.393905874926191,
+          "sample_sd": 2.931923942910047,
+          "population_sd": 2.393905874926191,
+          "sd_convention": "population_sd",
+          "metric": "accuracy",
+          "questions_per_evaluation": 71,
+          "evaluation_records": 3,
+          "decoding_seeds": [
+            42,
+            123,
+            456
+          ]
+        }
+      },
+      "average": 68.57931750528812
+    }
+  ],
+  "glue_scoring": "classification"
+}

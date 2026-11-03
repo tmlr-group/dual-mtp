@@ -1,0 +1,42 @@
+model_name_or_path: Qwen/Qwen2.5-1.5B-Instruct
+data_path: data/math_train_7500.parquet
+head_num: 3
+head_config:
+  rank: 1024
+init_heads_from_lmhead: true
+head_lr_multiplier: 5.0
+lora_config:
+  enabled: true
+  rank: 16
+  alpha: 8
+  dropout: 0.01
+  target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+  - gate_proj
+  - up_proj
+  - down_proj
+  bias: none
+loss_weights:
+  ntp: 1.0
+  unmask: 0.01
+  mask: 0.005
+simulated_annealing:
+  initial_rate: 0.05
+  final_rate: 0.01
+causal_prefix_reuse:
+  enabled: true
+  backend: cache
+training_args:
+  warmup_steps: 50
+  dataloader_num_workers: 4
+  save_steps: 9999
+  save_total_limit: 1
+  per_device_train_batch_size: 4
+  gradient_accumulation_steps: 4
+  learning_rate: 0.0003
+  num_train_epochs: 1
+  logging_steps: 50
+  output_dir: outputs/qwen1_5b_math_dual

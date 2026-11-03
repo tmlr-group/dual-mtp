@@ -1,0 +1,339 @@
+defaults:
+  model_name_or_path: meta-llama/Meta-Llama-3-8B-Instruct
+  lora_config:
+    enabled: true
+    rank: 16
+    alpha: 8
+    dropout: 0.01
+    target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+    bias: none
+  loss_weights:
+    ntp: 1.0
+  training_args:
+    gradient_checkpointing: true
+    gradient_accumulation_reduction: sum
+    warmup_steps: 50
+    dataloader_num_workers: 4
+    save_steps: 9999
+    save_total_limit: 1
+experiments:
+  ntp_cola:
+    data_path: data/glue/train/cola_train.parquet
+    head_num: 0
+    init_heads_from_lmhead: false
+    loss_weights:
+      unmask: 0.0
+      mask: 0.0
+    simulated_annealing:
+      initial_rate: 0.0
+      final_rate: 0.0
+    training_args:
+      per_device_train_batch_size: 4
+      gradient_accumulation_steps: 4
+      learning_rate: 0.0002
+      num_train_epochs: 3
+      logging_steps: 10
+      output_dir: outputs/reproduction/llama3_8b_glue/ntp_cola
+  ntp_mrpc:
+    data_path: data/glue/train/mrpc_train.parquet
+    head_num: 0
+    init_heads_from_lmhead: false
+    loss_weights:
+      unmask: 0.0
+      mask: 0.0
+    simulated_annealing:
+      initial_rate: 0.0
+      final_rate: 0.0
+    training_args:
+      per_device_train_batch_size: 4
+      gradient_accumulation_steps: 4
+      learning_rate: 0.0002
+      num_train_epochs: 3
+      logging_steps: 10
+      output_dir: outputs/reproduction/llama3_8b_glue/ntp_mrpc
+  ntp_rte:
+    data_path: data/glue/train/rte_train.parquet
+    head_num: 0
+    init_heads_from_lmhead: false
+    loss_weights:
+      unmask: 0.0
+      mask: 0.0
+    simulated_annealing:
+      initial_rate: 0.0
+      final_rate: 0.0
+    training_args:
+      per_device_train_batch_size: 4
+      gradient_accumulation_steps: 4
+      learning_rate: 0.0002
+      num_train_epochs: 3
+      logging_steps: 10
+      output_dir: outputs/reproduction/llama3_8b_glue/ntp_rte
+  ntp_wnli:
+    data_path: data/glue/train/wnli_train.parquet
+    head_num: 0
+    init_heads_from_lmhead: false
+    loss_weights:
+      unmask: 0.0
+      mask: 0.0
+    simulated_annealing:
+      initial_rate: 0.0
+      final_rate: 0.0
+    training_args:
+      per_device_train_batch_size: 4
+      gradient_accumulation_steps: 4
+      learning_rate: 0.0005
+      num_train_epochs: 3
+      logging_steps: 10
+      output_dir: outputs/reproduction/llama3_8b_glue/ntp_wnli
+  mtp_math500: &mtp_math
+    data_path: data/math_train_7500.parquet
+    head_num: 3
+    head_config:
+      rank: 1024
+    init_heads_from_lmhead: true
+    head_lr_multiplier: 5.0
+    loss_weights:
+      unmask: 0.005
+      mask: 0.0
+    simulated_annealing:
+      initial_rate: 0.0
+      final_rate: 0.0
+    training_args:
+      per_device_train_batch_size: 2
+      gradient_accumulation_steps: 8
+      learning_rate: 0.0002
+      num_train_epochs: 1
+      logging_steps: 10
+      output_dir: outputs/reproduction/llama3_8b_compare/mtp_math
+  mtp_gsm8k: *mtp_math
+  mtp_cola:
+    data_path: data/glue/train/cola_train.parquet
+    head_num: 3
+    head_config:
+      rank: 1024
+    init_heads_from_lmhead: true
+    head_lr_multiplier: 5.0
+    loss_weights:
+      unmask: 0.005
+      mask: 0.0
+    simulated_annealing:
+      initial_rate: 0.0
+      final_rate: 0.0
+    training_args:
+      per_device_train_batch_size: 4
+      gradient_accumulation_steps: 4
+      learning_rate: 0.0002
+      num_train_epochs: 3
+      logging_steps: 10
+      output_dir: outputs/reproduction/llama3_8b_glue/mtp_cola
+  mtp_mrpc:
+    data_path: data/glue/train/mrpc_train.parquet
+    head_num: 3
+    head_config:
+      rank: 1024
+    init_heads_from_lmhead: true
+    head_lr_multiplier: 5.0
+    loss_weights:
+      unmask: 0.005
+      mask: 0.0
+    simulated_annealing:
+      initial_rate: 0.0
+      final_rate: 0.0
+    training_args:
+      per_device_train_batch_size: 4
+      gradient_accumulation_steps: 4
+      learning_rate: 0.0002
+      num_train_epochs: 3
+      logging_steps: 10
+      output_dir: outputs/reproduction/llama3_8b_glue/mtp_mrpc
+  mtp_rte:
+    data_path: data/glue/train/rte_train.parquet
+    head_num: 3
+    head_config:
+      rank: 1024
+    init_heads_from_lmhead: true
+    head_lr_multiplier: 5.0
+    loss_weights:
+      unmask: 0.005
+      mask: 0.0
+    simulated_annealing:
+      initial_rate: 0.0
+      final_rate: 0.0
+    training_args:
+      per_device_train_batch_size: 4
+      gradient_accumulation_steps: 4
+      learning_rate: 0.0002
+      num_train_epochs: 3
+      logging_steps: 10
+      output_dir: outputs/reproduction/llama3_8b_glue/mtp_rte
+  mtp_wnli:
+    data_path: data/glue/train/wnli_train.parquet
+    head_num: 3
+    head_config:
+      rank: 1024
+    init_heads_from_lmhead: true
+    head_lr_multiplier: 5.0
+    loss_weights:
+      unmask: 0.005
+      mask: 0.0
+    simulated_annealing:
+      initial_rate: 0.0
+      final_rate: 0.0
+    training_args:
+      per_device_train_batch_size: 4
+      gradient_accumulation_steps: 4
+      learning_rate: 0.0005
+      num_train_epochs: 3
+      logging_steps: 10
+      output_dir: outputs/reproduction/llama3_8b_glue/mtp_wnli
+  dual_math500:
+    causal_prefix_reuse:
+      enabled: true
+      backend: cache
+    data_path: data/math_train_7500.parquet
+    head_num: 3
+    head_config:
+      rank: 1024
+    init_heads_from_lmhead: true
+    head_lr_multiplier: 5.0
+    loss_weights:
+      unmask: 0.01
+      mask: 0.005
+    simulated_annealing:
+      initial_rate: 0.05
+      final_rate: 0.01
+    training_args:
+      gradient_checkpointing: false
+      per_device_train_batch_size: 2
+      gradient_accumulation_steps: 8
+      learning_rate: 0.0002
+      num_train_epochs: 1
+      logging_steps: 10
+      output_dir: outputs/reproduction/llama3_8b_compare/exp1_strong_signal_math
+  dual_gsm8k:
+    causal_prefix_reuse:
+      enabled: true
+      backend: cache
+    data_path: data/gsm8k/main/train-00000-of-00001.parquet
+    head_num: 3
+    head_config:
+      rank: 1024
+    init_heads_from_lmhead: true
+    head_lr_multiplier: 10.0
+    loss_weights:
+      unmask: 0.01
+      mask: 0.003
+    simulated_annealing:
+      initial_rate: 0.03
+      final_rate: 0.005
+    training_args:
+      gradient_checkpointing: false
+      per_device_train_batch_size: 2
+      gradient_accumulation_steps: 8
+      learning_rate: 0.0002
+      num_train_epochs: 1
+      logging_steps: 10
+      output_dir: outputs/reproduction/llama3_8b_compare/exp3_aggressive_gsm8k
+  dual_cola:
+    causal_prefix_reuse:
+      enabled: true
+      backend: cache
+    data_path: data/glue/train/cola_train.parquet
+    head_num: 3
+    head_config:
+      rank: 1024
+    init_heads_from_lmhead: true
+    head_lr_multiplier: 5.0
+    loss_weights:
+      unmask: 0.005
+      mask: 0.001
+    simulated_annealing:
+      initial_rate: 0.03
+      final_rate: 0.005
+    training_args:
+      gradient_checkpointing: false
+      per_device_train_batch_size: 4
+      gradient_accumulation_steps: 4
+      learning_rate: 0.0002
+      num_train_epochs: 3
+      logging_steps: 10
+      output_dir: outputs/reproduction/llama3_8b_glue/dualmtp_cola
+  dual_mrpc:
+    causal_prefix_reuse:
+      enabled: true
+      backend: cache
+    data_path: data/glue/train/mrpc_train.parquet
+    head_num: 3
+    head_config:
+      rank: 1024
+    init_heads_from_lmhead: true
+    head_lr_multiplier: 5.0
+    loss_weights:
+      unmask: 0.005
+      mask: 0.001
+    simulated_annealing:
+      initial_rate: 0.03
+      final_rate: 0.005
+    training_args:
+      gradient_checkpointing: false
+      per_device_train_batch_size: 4
+      gradient_accumulation_steps: 4
+      learning_rate: 0.0002
+      num_train_epochs: 3
+      logging_steps: 10
+      output_dir: outputs/reproduction/llama3_8b_glue/dualmtp_mrpc
+  dual_rte:
+    causal_prefix_reuse:
+      enabled: true
+      backend: cache
+    data_path: data/glue/train/rte_train.parquet
+    head_num: 3
+    head_config:
+      rank: 1024
+    init_heads_from_lmhead: true
+    head_lr_multiplier: 5.0
+    loss_weights:
+      unmask: 0.01
+      mask: 0.005
+    simulated_annealing:
+      initial_rate: 0.05
+      final_rate: 0.01
+    training_args:
+      gradient_checkpointing: false
+      per_device_train_batch_size: 4
+      gradient_accumulation_steps: 4
+      learning_rate: 0.0002
+      num_train_epochs: 3
+      logging_steps: 10
+      output_dir: outputs/reproduction/llama3_8b_glue/dualmtp_rte_exp1
+  dual_wnli:
+    causal_prefix_reuse:
+      enabled: true
+      backend: cache
+    data_path: data/glue/train/wnli_train.parquet
+    head_num: 3
+    head_config:
+      rank: 1024
+    init_heads_from_lmhead: true
+    head_lr_multiplier: 5.0
+    loss_weights:
+      unmask: 0.005
+      mask: 0.001
+    simulated_annealing:
+      initial_rate: 0.03
+      final_rate: 0.005
+    training_args:
+      gradient_checkpointing: false
+      per_device_train_batch_size: 4
+      gradient_accumulation_steps: 4
+      learning_rate: 0.0005
+      num_train_epochs: 3
+      logging_steps: 10
+      output_dir: outputs/reproduction/llama3_8b_glue/dualmtp_wnli

@@ -1,0 +1,567 @@
+{
+  "scoring_protocol": "final-answer",
+  "max_new_tokens": 2048,
+  "unit": "percent",
+  "groups": [
+    {
+      "name": "qwen1_5b_mtp_d1",
+      "accuracy": {
+        "mean": 47.384382107657316,
+        "sample_sd": 0.5467098219050796,
+        "population_sd": 0.44638670034510347
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "correct": 631,
+          "questions": 1319,
+          "accuracy": 47.83927217589083
+        },
+        {
+          "seed": 123,
+          "correct": 617,
+          "questions": 1319,
+          "accuracy": 46.7778620166793
+        },
+        {
+          "seed": 456,
+          "correct": 627,
+          "questions": 1319,
+          "accuracy": 47.53601213040182
+        }
+      ]
+    },
+    {
+      "name": "qwen1_5b_mtp_d2",
+      "accuracy": {
+        "mean": 48.29416224412434,
+        "sample_sd": 0.6738585608275631,
+        "population_sd": 0.5502032109445835
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "correct": 634,
+          "questions": 1319,
+          "accuracy": 48.06671721000758
+        },
+        {
+          "seed": 123,
+          "correct": 647,
+          "questions": 1319,
+          "accuracy": 49.05231235784685
+        },
+        {
+          "seed": 456,
+          "correct": 630,
+          "questions": 1319,
+          "accuracy": 47.76345716451858
+        }
+      ]
+    },
+    {
+      "name": "qwen1_5b_mtp_d3",
+      "accuracy": {
+        "mean": 47.63709881223149,
+        "sample_sd": 1.5357608899912558,
+        "population_sd": 1.253943515800382
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "correct": 622,
+          "questions": 1319,
+          "accuracy": 47.15693707354056
+        },
+        {
+          "seed": 123,
+          "correct": 651,
+          "questions": 1319,
+          "accuracy": 49.35557240333586
+        },
+        {
+          "seed": 456,
+          "correct": 612,
+          "questions": 1319,
+          "accuracy": 46.39878695981805
+        }
+      ]
+    },
+    {
+      "name": "qwen1_5b_mtp_d4",
+      "accuracy": {
+        "mean": 47.915087187263076,
+        "sample_sd": 1.8953752843062937,
+        "population_sd": 1.5475674392110055
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "correct": 607,
+          "questions": 1319,
+          "accuracy": 46.019711902956786
+        },
+        {
+          "seed": 123,
+          "correct": 657,
+          "questions": 1319,
+          "accuracy": 49.81046247156937
+        },
+        {
+          "seed": 456,
+          "correct": 632,
+          "questions": 1319,
+          "accuracy": 47.915087187263076
+        }
+      ]
+    },
+    {
+      "name": "qwen1_5b_mtp_d5",
+      "accuracy": {
+        "mean": 49.58301743745262,
+        "sample_sd": 0.7694383294232168,
+        "population_sd": 0.6282437652087979
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "correct": 643,
+          "questions": 1319,
+          "accuracy": 48.74905231235785
+        },
+        {
+          "seed": 123,
+          "correct": 663,
+          "questions": 1319,
+          "accuracy": 50.26535253980288
+        },
+        {
+          "seed": 456,
+          "correct": 656,
+          "questions": 1319,
+          "accuracy": 49.73464746019712
+        }
+      ]
+    },
+    {
+      "name": "qwen1_5b_dualmtp_d1",
+      "accuracy": {
+        "mean": 46.626231993934795,
+        "sample_sd": 1.0505236133852174,
+        "population_sd": 0.8577489385128703
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "correct": 623,
+          "questions": 1319,
+          "accuracy": 47.23275208491281
+        },
+        {
+          "seed": 123,
+          "correct": 623,
+          "questions": 1319,
+          "accuracy": 47.23275208491281
+        },
+        {
+          "seed": 456,
+          "correct": 599,
+          "questions": 1319,
+          "accuracy": 45.41319181197877
+        }
+      ]
+    },
+    {
+      "name": "qwen1_5b_dualmtp_d2",
+      "accuracy": {
+        "mean": 47.23275208491281,
+        "sample_sd": 0.8023506629460448,
+        "population_sd": 0.6551165730005399
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "correct": 615,
+          "questions": 1319,
+          "accuracy": 46.6262319939348
+        },
+        {
+          "seed": 123,
+          "correct": 635,
+          "questions": 1319,
+          "accuracy": 48.14253222137983
+        },
+        {
+          "seed": 456,
+          "correct": 619,
+          "questions": 1319,
+          "accuracy": 46.929492039423806
+        }
+      ]
+    },
+    {
+      "name": "qwen1_5b_dualmtp_d3",
+      "accuracy": {
+        "mean": 48.723780641900426,
+        "sample_sd": 1.375856213173232,
+        "population_sd": 1.1233818939041125
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "correct": 626,
+          "questions": 1319,
+          "accuracy": 47.460197119029566
+        },
+        {
+          "seed": 123,
+          "correct": 662,
+          "questions": 1319,
+          "accuracy": 50.18953752843063
+        },
+        {
+          "seed": 456,
+          "correct": 640,
+          "questions": 1319,
+          "accuracy": 48.52160727824109
+        }
+      ]
+    },
+    {
+      "name": "qwen1_5b_dualmtp_d4",
+      "accuracy": {
+        "mean": 48.11726055092242,
+        "sample_sd": 0.9139823765491597,
+        "population_sd": 0.7462634854805864
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "correct": 622,
+          "questions": 1319,
+          "accuracy": 47.15693707354056
+        },
+        {
+          "seed": 123,
+          "correct": 646,
+          "questions": 1319,
+          "accuracy": 48.9764973464746
+        },
+        {
+          "seed": 456,
+          "correct": 636,
+          "questions": 1319,
+          "accuracy": 48.21834723275209
+        }
+      ]
+    },
+    {
+      "name": "qwen1_5b_dualmtp_d5",
+      "accuracy": {
+        "mean": 48.091988880464996,
+        "sample_sd": 0.9044998821416844,
+        "population_sd": 0.7385210612182165
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "correct": 638,
+          "questions": 1319,
+          "accuracy": 48.369977255496586
+        },
+        {
+          "seed": 123,
+          "correct": 621,
+          "questions": 1319,
+          "accuracy": 47.08112206216831
+        },
+        {
+          "seed": 456,
+          "correct": 644,
+          "questions": 1319,
+          "accuracy": 48.824867323730096
+        }
+      ]
+    },
+    {
+      "name": "qwen7b_mtp_d1",
+      "accuracy": {
+        "mean": 70.91230730351276,
+        "sample_sd": 0.7044407310976154,
+        "population_sd": 0.5751734484074307
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "correct": 946,
+          "questions": 1319,
+          "accuracy": 71.72100075815011
+        },
+        {
+          "seed": 123,
+          "correct": 929,
+          "questions": 1319,
+          "accuracy": 70.43214556482184
+        },
+        {
+          "seed": 456,
+          "correct": 931,
+          "questions": 1319,
+          "accuracy": 70.58377558756634
+        }
+      ]
+    },
+    {
+      "name": "qwen7b_mtp_d2",
+      "accuracy": {
+        "mean": 71.34192570128884,
+        "sample_sd": 1.389712113709125,
+        "population_sd": 1.1346951893173438
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "correct": 957,
+          "questions": 1319,
+          "accuracy": 72.55496588324488
+        },
+        {
+          "seed": 123,
+          "correct": 921,
+          "questions": 1319,
+          "accuracy": 69.82562547384381
+        },
+        {
+          "seed": 456,
+          "correct": 945,
+          "questions": 1319,
+          "accuracy": 71.64518574677786
+        }
+      ]
+    },
+    {
+      "name": "qwen7b_mtp_d3",
+      "accuracy": {
+        "mean": 72.25170583775588,
+        "sample_sd": 4.202778332535314,
+        "population_sd": 3.4315541389122135
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "correct": 986,
+          "questions": 1319,
+          "accuracy": 74.75360121304018
+        },
+        {
+          "seed": 123,
+          "correct": 984,
+          "questions": 1319,
+          "accuracy": 74.60197119029567
+        },
+        {
+          "seed": 456,
+          "correct": 889,
+          "questions": 1319,
+          "accuracy": 67.39954510993176
+        }
+      ]
+    },
+    {
+      "name": "qwen7b_mtp_d4",
+      "accuracy": {
+        "mean": 71.31665403083144,
+        "sample_sd": 0.683737642581182,
+        "population_sd": 0.5582694474191187
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "correct": 950,
+          "questions": 1319,
+          "accuracy": 72.02426080363912
+        },
+        {
+          "seed": 123,
+          "correct": 940,
+          "questions": 1319,
+          "accuracy": 71.2661106899166
+        },
+        {
+          "seed": 456,
+          "correct": 932,
+          "questions": 1319,
+          "accuracy": 70.65959059893859
+        }
+      ]
+    },
+    {
+      "name": "qwen7b_mtp_d5",
+      "accuracy": {
+        "mean": 71.99898913318171,
+        "sample_sd": 1.5763932447561975,
+        "population_sd": 1.2871196945409993
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "correct": 965,
+          "questions": 1319,
+          "accuracy": 73.1614859742229
+        },
+        {
+          "seed": 123,
+          "correct": 926,
+          "questions": 1319,
+          "accuracy": 70.20470053070508
+        },
+        {
+          "seed": 456,
+          "correct": 958,
+          "questions": 1319,
+          "accuracy": 72.63078089461713
+        }
+      ]
+    },
+    {
+      "name": "qwen7b_dualmtp_d1",
+      "accuracy": {
+        "mean": 71.97371746272428,
+        "sample_sd": 2.3930817490341356,
+        "population_sd": 1.9539430659669141
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "correct": 985,
+          "questions": 1319,
+          "accuracy": 74.67778620166793
+        },
+        {
+          "seed": 123,
+          "correct": 925,
+          "questions": 1319,
+          "accuracy": 70.12888551933283
+        },
+        {
+          "seed": 456,
+          "correct": 938,
+          "questions": 1319,
+          "accuracy": 71.1144806671721
+        }
+      ]
+    },
+    {
+      "name": "qwen7b_dualmtp_d2",
+      "accuracy": {
+        "mean": 70.25524387161991,
+        "sample_sd": 1.4785547107718053,
+        "population_sd": 1.2072348660597618
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "correct": 949,
+          "questions": 1319,
+          "accuracy": 71.94844579226687
+        },
+        {
+          "seed": 123,
+          "correct": 913,
+          "questions": 1319,
+          "accuracy": 69.2191053828658
+        },
+        {
+          "seed": 456,
+          "correct": 918,
+          "questions": 1319,
+          "accuracy": 69.59818043972706
+        }
+      ]
+    },
+    {
+      "name": "qwen7b_dualmtp_d3",
+      "accuracy": {
+        "mean": 71.24083901945919,
+        "sample_sd": 1.441150106584109,
+        "population_sd": 1.176694134629553
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "correct": 959,
+          "questions": 1319,
+          "accuracy": 72.70659590598939
+        },
+        {
+          "seed": 123,
+          "correct": 939,
+          "questions": 1319,
+          "accuracy": 71.19029567854435
+        },
+        {
+          "seed": 456,
+          "correct": 921,
+          "questions": 1319,
+          "accuracy": 69.82562547384381
+        }
+      ]
+    },
+    {
+      "name": "qwen7b_dualmtp_d4",
+      "accuracy": {
+        "mean": 70.86176396259792,
+        "sample_sd": 1.135539142717263,
+        "population_sd": 0.9271638275382463
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "correct": 947,
+          "questions": 1319,
+          "accuracy": 71.79681576952237
+        },
+        {
+          "seed": 123,
+          "correct": 939,
+          "questions": 1319,
+          "accuracy": 71.19029567854435
+        },
+        {
+          "seed": 456,
+          "correct": 918,
+          "questions": 1319,
+          "accuracy": 69.59818043972706
+        }
+      ]
+    },
+    {
+      "name": "qwen7b_dualmtp_d5",
+      "accuracy": {
+        "mean": 70.17942886024765,
+        "sample_sd": 0.8035437500927294,
+        "population_sd": 0.6560907245765567
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "correct": 937,
+          "questions": 1319,
+          "accuracy": 71.03866565579985
+        },
+        {
+          "seed": 123,
+          "correct": 924,
+          "questions": 1319,
+          "accuracy": 70.05307050796057
+        },
+        {
+          "seed": 456,
+          "correct": 916,
+          "questions": 1319,
+          "accuracy": 69.44655041698256
+        }
+      ]
+    }
+  ]
+}
